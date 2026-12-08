@@ -180,7 +180,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "EIV_ZsO2BfTQSZn0LnEiH6JA7_E",
+  "etag": "OQMRa4BdXwtMBTHun17aDVFZZrE",
   "id": "-DIwbd-rtiE",
   "snippet": {
     "publishedAt": "2026-03-20T23:13:49Z",
@@ -360,7 +360,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "nNesl_8Yo2UU2sRsaHRiP87Q7MU",
+  "etag": "MsKQ_RGsv20MRp5VF3-up2Ps-4s",
   "id": "-U_XZOTCMwI",
   "snippet": {
     "publishedAt": "2022-03-24T10:09:44Z",
@@ -620,7 +620,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "-9MAIobc9k2L12BdnbxMAUr-UTo",
+  "etag": "mqHArk_KITF9kwxEa7F7GN8irlM",
   "id": "-zLydxMZmlc",
   "snippet": {
     "publishedAt": "2025-08-25T05:10:52Z",
@@ -1254,7 +1254,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "_6LuXZ_VLbY9n3t7CMNjasVlaUc",
+  "etag": "OqKkyq3OpsAG3xe4tLPEn638G6s",
   "id": "0yeHi6LsRXw",
   "snippet": {
     "publishedAt": "2021-10-09T20:01:01Z",
@@ -1307,7 +1307,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "129",
+    "viewCount": "130",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -1519,7 +1519,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "c-kix2hwEhFDNdQ54A51Mbr2AO4",
+  "etag": "WsWh5AlGGx2yx2MWUWiVlUUmVAc",
   "id": "1N2L16ybigs",
   "snippet": {
     "publishedAt": "2026-10-28T14:42:30Z",
@@ -1577,7 +1577,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "11",
+    "viewCount": "15",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -2064,7 +2064,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Z6ChkjSsBdDKoEVBBAQZGpMnAC8",
+  "etag": "DGb3-9SqlofjC6yNZZPSBq8e_ts",
   "id": "1ylUt2VZjV4",
   "snippet": {
     "publishedAt": "2021-12-23T03:40:15Z",
@@ -2871,7 +2871,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "bmOna6QyUzporWmG-DzWlKDpD8g",
+  "etag": "XAb03K9hvhyZWo41HSGht0nFfwo",
   "id": "2NOAm3fwNps",
   "snippet": {
     "publishedAt": "2025-12-07T14:39:19Z",
@@ -2929,7 +2929,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "212",
+    "viewCount": "217",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -2963,7 +2963,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "cJBVo4ugBH7XJiCmbQaluC03ON4",
+  "etag": "VSfhMR8cELEGcZ4oNgCBkaTwEYA",
   "id": "2QF9Jphxta4",
   "snippet": {
     "publishedAt": "2026-02-02T05:34:47Z",
@@ -5234,7 +5234,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "-5UoW1aau9rVXHycTn79Gf3xuLM",
+  "etag": "9IO4F0ne9PovE-rP4WOYHDV-88k",
   "id": "552iFrvojYE",
   "snippet": {
     "publishedAt": "2024-05-29T19:05:30Z",
@@ -5297,7 +5297,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "359",
+    "viewCount": "363",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -6229,7 +6229,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "qbLzNw_2AyQXw9Z1RuyuakAbvOE",
+  "etag": "BGImpixct2Dpg7ZtN9WPDT2IcQU",
   "id": "6OloUBm29TY",
   "snippet": {
     "publishedAt": "2021-05-14T02:23:27Z",
@@ -6319,7 +6319,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ZaZQKO7OrT5xhsRpN8ZpdIDsL9A",
+  "etag": "wAS4BYcQtPQaxC6AvkE-mAv8dDk",
   "id": "6RFsSTXBCJ4",
   "snippet": {
     "publishedAt": "2020-04-09T23:47:12Z",
@@ -6871,7 +6871,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ttMYaopAPZ6Z03r-mB8lkhr14GI",
+  "etag": "l9YKxl8YXMZptGoiLjGdGCCnIws",
   "id": "6kTPPQFC2b0",
   "snippet": {
     "publishedAt": "2020-04-09T00:30:25Z",
@@ -7058,7 +7058,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "nzqHn-c9dDuSts8UAUsRh36YfCw",
+  "etag": "yP8dpQwXPiM8JDDfmHFiuEaLNxc",
   "id": "6nGtnxidXvU",
   "snippet": {
     "publishedAt": "2024-05-10T21:09:57Z",
@@ -7601,7 +7601,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "lFD1mPypE6cswlIUshHG4xmIKVs",
+  "etag": "oTcPgl6C7dMo6STqYnvUeKWq4A4",
   "id": "7Dr6hsoC-YU",
   "snippet": {
     "publishedAt": "2026-04-03T04:18:07Z",
@@ -7664,7 +7664,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "186",
+    "viewCount": "188",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -7696,7 +7696,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "3hmI-7fhYVfnMIT8hbyHHOMYFpM",
+  "etag": "uI6P37GjIVBFuE6jx0x4uwgAbMQ",
   "id": "7ETmLT16e5Q",
   "snippet": {
     "publishedAt": "2026-11-16T05:58:30Z",
@@ -7759,7 +7759,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "114",
+    "viewCount": "124",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -7773,35 +7773,15 @@
   "recordingDetails": {},
   "fileDetails": {
     "fileName": "livestream.str",
-    "fileSize": "502183730",
-    "fileType": "video",
-    "container": "webm",
-    "videoStreams": [
-      {
-        "widthPixels": 1920,
-        "heightPixels": 1080,
-        "frameRateFps": 30,
-        "aspectRatio": 1.7777777777777777,
-        "codec": "vp9",
-        "bitrateBps": "1173948"
-      }
-    ],
-    "audioStreams": [
-      {
-        "channelCount": 2,
-        "codec": "aac",
-        "bitrateBps": "128180"
-      }
-    ],
-    "bitrateBps": "1302128"
+    "fileSize": "502183730"
   },
   "processingDetails": {
     "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
+    "thumbnailsAvailability": "inProgress"
   },
   "liveStreamingDetails": {
     "actualStartTime": "2026-11-15T16:20:02Z",
@@ -8536,7 +8516,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "BuwSyGgB-lminqFNMHreQfX2o8A",
+  "etag": "kIk4__WxhAirt1YcBlRIrWYQdo0",
   "id": "81_381MqCmw",
   "snippet": {
     "publishedAt": "2020-11-08T15:06:25Z",
@@ -8545,27 +8525,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CJCgjtgG&rs=AOn4CLCkhzoufWDAEnuFBahB5fPojg3Gig",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CNii4dgG&rs=AOn4CLDzwzot_dpp3hGqD0TYbySY1q5GAw",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLAaV0DfZkgFrsia-vaL5E4AqS4IOw",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLC-F7VlkV83-WlGgUJrnQU9i43CdQ",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLDPihtDo9JoGgoCo-K2VbseqkL3eg",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDNnqDWZQo9gxHAqXSlm1jgDGFIjQ",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLAv1x6aXaK3FOdJR22VS23t-49y3Q",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLDa9F_xsBNV7yviOjYi12gtv3SwsQ",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLCooq06rOD7G2TKIE_PFTZO6k7-BA",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLByLf94kqLJYUoQZJn7NEPdb0Bo4A",
         "width": 1280,
         "height": 720
       }
@@ -8716,7 +8696,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "BMD9Uk8dl2WCYL5oKdiVgBR2rS0",
+  "etag": "zqIWcExOdQ7AnDTVtV2MhjFjwdo",
   "id": "8BHJ8MDFRlQ",
   "snippet": {
     "publishedAt": "2026-04-17T12:07:13Z",
@@ -8774,7 +8754,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "525",
+    "viewCount": "545",
     "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -9695,7 +9675,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Uel0O6MLcFZ5M9MZLNkwgclPlyw",
+  "etag": "xGZLN0M16OiIGfruBf6xDexT46U",
   "id": "9OOHXjeaEQA",
   "snippet": {
     "publishedAt": "2025-04-25T18:50:06Z",
@@ -10788,7 +10768,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "FWxEBn6vsfQiSOIkoRNCLhYXA5Y",
+  "etag": "_kciOWjUBaQAxLUpJMVMFWUl44k",
   "id": "AsNLzlNX5zE",
   "snippet": {
     "publishedAt": "2026-07-26T16:57:39Z",
@@ -10797,27 +10777,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CJCgjtgG&rs=AOn4CLANUkZhsPUcLtB1QWivugDInXlT7A",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CNii4dgG&rs=AOn4CLDAOEDHW0a7-oiyeUziPdEPguqKkA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLB-7J85FSKtCa8Ea7DoLMNyDS6pUw",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAf9tgf1RSMjKJ-ns63XJ7nbqTIkA",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLCpIJh_yQXj1-KOtJYIXVlE6cKOEQ",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDHv3wIeusFJEgcPKgK3uKpj_ZVFQ",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLCXQHJU83ppwirYTB2lFlmoHx7IXA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLCi70gmykiMtgsyu-QxLlvmi0xFrw",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLBILtKv7WirKOVskFxSXjOReTbaAw",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLBpE34KwC-EgateF4lMlgLr6qRh5w",
         "width": 1280,
         "height": 720
       }
@@ -11608,7 +11588,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "cp0jP-kyyxJJ7nX83DjVmMq1TzE",
+  "etag": "S_04REArYT6zdNIBkn0oHmxlihk",
   "id": "Bdpuu3P1vhk",
   "snippet": {
     "publishedAt": "2025-03-29T00:57:24Z",
@@ -11788,7 +11768,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "wlabE6ENK4GbQw598QEku3jtTj0",
+  "etag": "UZQ8pnbsAFm-ShdKi2BwvZyt13g",
   "id": "BfaHogPVYVM",
   "snippet": {
     "publishedAt": "2020-08-09T08:53:59Z",
@@ -12058,7 +12038,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "gQNWWgWGszVC7Bge-rE15fLa2pk",
+  "etag": "3Dj3eoAw5yCvx88zYEiIu0K7zV4",
   "id": "CMzXRIHxkTI",
   "snippet": {
     "publishedAt": "2023-09-25T04:47:56Z",
@@ -12419,7 +12399,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "DmzvbnQVOb98-0WIYR0_7ZD9fkg",
+  "etag": "efM3UY7XkMIsz-w2i1Q3dPYCrac",
   "id": "CuCkv5gJFbM",
   "snippet": {
     "publishedAt": "2022-10-20T18:20:37Z",
@@ -12961,7 +12941,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "CmKzd_916euSrgcWnUNlx0z4rsM",
+  "etag": "eLquzlSkc9JVSsASLfkFfcCqnu4",
   "id": "DfXP8WX_M4k",
   "snippet": {
     "publishedAt": "2025-10-23T17:28:52Z",
@@ -13019,7 +12999,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "100",
+    "viewCount": "103",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -13319,7 +13299,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "31GNaF1wLiPajcApVMoaXieQbKs",
+  "etag": "SSzMfTV5HltlFaQbkz8PVgPIDOo",
   "id": "ECjQOMmbAN8",
   "snippet": {
     "publishedAt": "2021-09-26T19:02:26Z",
@@ -13590,7 +13570,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "UyZ-_8Ep-XjUS5qbhRpCWtzsHHg",
+  "etag": "5f2noKiU0iueLQOlku67v2um9Bc",
   "id": "ENa0Evc6va8",
   "snippet": {
     "publishedAt": "2020-03-24T20:29:29Z",
@@ -14039,7 +14019,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "prCfLknJs2fKGhP-qVNzdqv3Uu8",
+  "etag": "W-vkUHRCGSEb9CAdSaYFxm5klRQ",
   "id": "ErlGWKU9NnI",
   "snippet": {
     "publishedAt": "2021-04-03T01:04:50Z",
@@ -14219,7 +14199,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "pPMi2mzE9y7x2-UH6_jUlC0lNOE",
+  "etag": "gGd35dD878i_MRItRvX7B71F5O4",
   "id": "F-6N_MrTXzc",
   "snippet": {
     "publishedAt": "2026-06-21T03:12:41Z",
@@ -14282,7 +14262,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "642",
+    "viewCount": "643",
     "likeCount": "0",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -14314,7 +14294,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "uN-yxHuNLT7GNmB9yGTyMiqsSGU",
+  "etag": "ybXAH1ZKnKwcGMYJW4DIm0Z5Eq0",
   "id": "F4x3DQGZFR4",
   "snippet": {
     "publishedAt": "2021-12-23T03:44:58Z",
@@ -14398,7 +14378,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "d7dXSFTbmZFgpEN72HynusRHOOc",
+  "etag": "WdTzmlKsCYDUSowwB9rDVJViUYM",
   "id": "FGUp8CtE_hQ",
   "snippet": {
     "publishedAt": "2021-12-25T07:59:09Z",
@@ -14670,7 +14650,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "3fTsHZrSTdOXwbNIjZ_Gk-R3hHk",
+  "etag": "vBgi4_6zYYWZPSLJfd_SIXT4MN0",
   "id": "FVypJsGQNg8",
   "snippet": {
     "publishedAt": "2020-03-22T17:28:44Z",
@@ -14848,7 +14828,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "66PqSzB0POGW4MDdz4njMFd9n-k",
+  "etag": "ZwLsJtEGv8Pr1jwvSe9oxSHhDrc",
   "id": "FdnRLqs-lbk",
   "snippet": {
     "publishedAt": "2022-03-24T10:09:27Z",
@@ -15114,53 +15094,54 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "A0-H0xIoZ9DGRDnzNc5M7FoP7Ys",
+  "etag": "uQNdd3WSFNxdGmHYEBT-wkXlP8c",
   "id": "G-MBdMO9S5Y",
   "snippet": {
-    "publishedAt": "2026-11-20T00:23:11Z",
+    "publishedAt": "2026-12-07T06:06:32Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Sunday of the Birth of John the Baptist",
-    "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 815 -- Anaphora of Saint John the Apostle",
+    "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/default.jpg?v=6aff92ef",
+        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/mqdefault.jpg?v=6aff92ef",
+        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/hqdefault.jpg?v=6aff92ef",
+        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/sddefault.jpg?v=6aff92ef",
+        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/maxresdefault.jpg?v=6aff92ef",
+        "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       }
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "categoryId": "29",
-    "liveBroadcastContent": "upcoming",
+    "liveBroadcastContent": "none",
     "defaultLanguage": "en",
     "localized": {
       "title": "Sunday of the Birth of John the Baptist",
-      "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 815 -- Anaphora of Saint John the Apostle"
-    }
+      "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist"
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
-    "duration": "P0D",
+    "duration": "PT1H33M21S",
     "dimension": "2d",
-    "definition": "sd",
+    "definition": "hd",
     "caption": "false",
     "licensedContent": false,
     "contentRating": {},
@@ -15168,7 +15149,7 @@
     "hasCustomThumbnail": true
   },
   "status": {
-    "uploadStatus": "uploaded",
+    "uploadStatus": "processed",
     "privacyStatus": "public",
     "license": "youtube",
     "embeddable": true,
@@ -15177,9 +15158,9 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
-    "dislikeCount": "0",
+    "viewCount": "108",
+    "likeCount": "4",
+    "dislikeCount": "1",
     "favoriteCount": "0",
     "commentCount": "0"
   },
@@ -15190,19 +15171,41 @@
   },
   "recordingDetails": {},
   "fileDetails": {
-    "fileName": "livestream.str"
+    "fileName": "livestream.str",
+    "fileSize": "639210986",
+    "fileType": "video",
+    "container": "webm",
+    "videoStreams": [
+      {
+        "widthPixels": 1920,
+        "heightPixels": 1080,
+        "frameRateFps": 30,
+        "aspectRatio": 1.7777777777777777,
+        "codec": "vp9",
+        "bitrateBps": "1630614"
+      }
+    ],
+    "audioStreams": [
+      {
+        "channelCount": 2,
+        "codec": "aac",
+        "bitrateBps": "128008"
+      }
+    ],
+    "bitrateBps": "1758622"
   },
   "processingDetails": {
-    "processingStatus": "processing",
-    "fileDetailsAvailability": "inProgress",
-    "processingIssuesAvailability": "inProgress",
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "inProgress"
+    "thumbnailsAvailability": "available"
   },
   "liveStreamingDetails": {
-    "scheduledStartTime": "2026-12-06T16:30:00Z",
-    "activeLiveChatId": "Cg0KC0ctTUJkTU85UzVZKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILRy1NQmRNTzlTNVk"
+    "actualStartTime": "2026-12-06T16:18:59Z",
+    "actualEndTime": "2026-12-06T17:52:04Z",
+    "scheduledStartTime": "2026-12-06T16:30:00Z"
   }
 }
 {
@@ -15574,7 +15577,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "v1Dm6IVr1H0ly1BTTciRe8guBrs",
+  "etag": "OvQfYgRHPgyfVRmHdoOtVFDw6Yw",
   "id": "GOOhwE1PrvA",
   "snippet": {
     "publishedAt": "2024-05-21T15:34:58Z",
@@ -15845,7 +15848,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "U3XPjCE3ZoY7RsEuMjR51Gq6AXE",
+  "etag": "95VdLv_miHtLprrDy94gmejOOEc",
   "id": "GcYSiw5S4MA",
   "snippet": {
     "publishedAt": "2020-04-23T11:11:29Z",
@@ -15854,27 +15857,27 @@
     "description": "Text: http://ololc.org/doc/sunday.pdf\n\n\nBulletin: http://ololc.org/doc/200419-bulletin.pdf",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CJCgjtgG&rs=AOn4CLCapOtreCahRTymOKuv2r0aqXVdgw",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CNii4dgG&rs=AOn4CLDEiCSSL9BU0zInRFBlCVHywub08w",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLAwaWPw89BLt4yTKD2Es-clxTLZbg",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCOocDon_1bPJoYj-o77GRDm7fyRw",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLDsPTm2yW_V-yrfJ0vyC2-SFIkdhQ",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDPqRvp6jQup-53muMCPICs-ywggw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLBf8XLK90wEtYl0gUB52qZMJUMIww",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLBI3RrX15EOHZ6qxN8U9QBAJqh7bg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLDngP7qFfwuyJqTA8KQt48RfE2Nrw",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDLxqJr4FouvQOSFhVdBt5OIx9bTA",
         "width": 1280,
         "height": 720
       }
@@ -16204,7 +16207,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "E62b5pRg9AeMDXL9NxHxgZclbUw",
+  "etag": "uUg07uRfXJLhSwh9q54236P8z8Q",
   "id": "GmPdYUZbw_g",
   "snippet": {
     "publishedAt": "2020-10-30T21:19:38Z",
@@ -16474,7 +16477,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "B_aQ04OjEMbSan5Cj62qP8p6464",
+  "etag": "XL3HZJMMgd4AiQD0gXYBeaBfF2U",
   "id": "H4_sjTXdPMw",
   "snippet": {
     "publishedAt": "2020-03-29T15:39:27Z",
@@ -16562,7 +16565,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "BTPZwCYC6O6pTmeX85oq5X7KA_Y",
+  "etag": "L3jwEzgTfVJYTVIlv3qqx2qyz4g",
   "id": "H6YSkhw14GE",
   "snippet": {
     "publishedAt": "2026-07-20T05:01:39Z",
@@ -16625,7 +16628,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "192",
+    "viewCount": "193",
     "likeCount": "6",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -17107,7 +17110,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "lmZDfSSm-F3GyLkKNjA47A7lyGM",
+  "etag": "hZt_kLVaDBluXB2QG1Nsw-Q7Qqg",
   "id": "HqLe3btLwy0",
   "snippet": {
     "publishedAt": "2021-10-19T15:04:09Z",
@@ -17383,7 +17386,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "FrG43RJ1v1mGaeGG9Z8Fw1ncncs",
+  "etag": "7LD4tf3lb4l7ouhfgYwrBqaa08w",
   "id": "I9ms5kPLPxI",
   "snippet": {
     "publishedAt": "2021-12-19T22:21:34Z",
@@ -18196,7 +18199,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "qDdc07_8qSQGBqSsyc8IHY6wRkM",
+  "etag": "37mKpR8PGAKZnWDBa9nhbLPgnn8",
   "id": "IyOEoMNCdqA",
   "snippet": {
     "publishedAt": "2026-04-12T10:20:59Z",
@@ -19023,7 +19026,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "SUcbC4fY2DeFcOoNVti9FiFN6XY",
+  "etag": "DJmtG0ZArHgLz8inakmtkBSXucg",
   "id": "JdfS3a5m9wE",
   "snippet": {
     "publishedAt": "2021-04-25T02:03:43Z",
@@ -19086,7 +19089,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "625",
+    "viewCount": "628",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -19479,7 +19482,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "1I_6nEMYshFwRRijKyVTtps3XAA",
+  "etag": "aC5-lRzYnUuNu6umiok2fyCRqsQ",
   "id": "K1STWSmu91Y",
   "snippet": {
     "publishedAt": "2026-03-14T13:32:47Z",
@@ -19661,7 +19664,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ICPBFrZBRLlgNzUetKL3QKEH5iU",
+  "etag": "zShUxFgySUrEWVACfDCqvErtf2I",
   "id": "K8oLQ__3hBE",
   "snippet": {
     "publishedAt": "2020-04-04T00:05:04Z",
@@ -19724,7 +19727,7 @@
   },
   "statistics": {
     "viewCount": "533",
-    "likeCount": "8",
+    "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -19749,53 +19752,53 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ky7Z3ptemueYgp9XE1fsZyVQl7c",
+  "etag": "jZm0ptgjnbDJBIjL_Hz8slMiLE4",
   "id": "KHmdKql5q60",
   "snippet": {
-    "publishedAt": "2026-10-23T08:56:47Z",
+    "publishedAt": "2026-11-30T06:01:50Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Sunday of the Visitation of the Virgin to Elizabeth",
-    "description": "November 29, 2026: The Visitation of the Virgin to Elizabeth, Third Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 38 -- Visitation of the Virgin to Elizabeth\nPage 748 -- Creed\nPage 876 -- Anaphora of Saint John Chrysostom",
+    "description": "November 29, 2026: The Visitation of the Virgin to Elizabeth, Third Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 38 -- Visitation of the Virgin to Elizabeth\nPage 748 -- Creed\nPage 815 -- Anaphora of Saint John the Apostle\n\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:22 Lighting of the church\n00:05:18 Opening hymn\n00:17:20 Readings\n00:27:19 Homily\n00:39:53 Creed\n00:45:10 Anaphora of Saint John the Apostle\n01:00:32 Communion\n01:09:50 Announcements",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/KHmdKql5q60/default.jpg?v=6adb214f",
+        "url": "https://i.ytimg.com/vi/KHmdKql5q60/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/KHmdKql5q60/mqdefault.jpg?v=6adb214f",
+        "url": "https://i.ytimg.com/vi/KHmdKql5q60/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/KHmdKql5q60/hqdefault.jpg?v=6adb214f",
+        "url": "https://i.ytimg.com/vi/KHmdKql5q60/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/KHmdKql5q60/sddefault.jpg?v=6adb214f",
+        "url": "https://i.ytimg.com/vi/KHmdKql5q60/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/KHmdKql5q60/maxresdefault.jpg?v=6adb214f",
+        "url": "https://i.ytimg.com/vi/KHmdKql5q60/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       }
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "categoryId": "29",
-    "liveBroadcastContent": "upcoming",
+    "liveBroadcastContent": "none",
     "defaultLanguage": "en",
     "localized": {
       "title": "Sunday of the Visitation of the Virgin to Elizabeth",
-      "description": "November 29, 2026: The Visitation of the Virgin to Elizabeth, Third Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 38 -- Visitation of the Virgin to Elizabeth\nPage 748 -- Creed\nPage 876 -- Anaphora of Saint John Chrysostom"
+      "description": "November 29, 2026: The Visitation of the Virgin to Elizabeth, Third Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 38 -- Visitation of the Virgin to Elizabeth\nPage 748 -- Creed\nPage 815 -- Anaphora of Saint John the Apostle\n\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:22 Lighting of the church\n00:05:18 Opening hymn\n00:17:20 Readings\n00:27:19 Homily\n00:39:53 Creed\n00:45:10 Anaphora of Saint John the Apostle\n01:00:32 Communion\n01:09:50 Announcements"
     }
   },
   "contentDetails": {
-    "duration": "P0D",
+    "duration": "PT1H17M46S",
     "dimension": "2d",
-    "definition": "sd",
+    "definition": "hd",
     "caption": "false",
     "licensedContent": false,
     "contentRating": {},
@@ -19803,7 +19806,7 @@
     "hasCustomThumbnail": true
   },
   "status": {
-    "uploadStatus": "uploaded",
+    "uploadStatus": "processed",
     "privacyStatus": "public",
     "license": "youtube",
     "embeddable": true,
@@ -19812,8 +19815,8 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "141",
+    "likeCount": "8",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -19825,19 +19828,41 @@
   },
   "recordingDetails": {},
   "fileDetails": {
-    "fileName": "livestream.str"
+    "fileName": "livestream.str",
+    "fileSize": "443695164",
+    "fileType": "video",
+    "container": "webm",
+    "videoStreams": [
+      {
+        "widthPixels": 1920,
+        "heightPixels": 1080,
+        "frameRateFps": 30,
+        "aspectRatio": 1.7777777777777777,
+        "codec": "vp9",
+        "bitrateBps": "2456260"
+      }
+    ],
+    "audioStreams": [
+      {
+        "channelCount": 2,
+        "codec": "aac",
+        "bitrateBps": "129608"
+      }
+    ],
+    "bitrateBps": "2585868"
   },
   "processingDetails": {
-    "processingStatus": "processing",
-    "fileDetailsAvailability": "inProgress",
-    "processingIssuesAvailability": "inProgress",
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "inProgress"
+    "thumbnailsAvailability": "available"
   },
   "liveStreamingDetails": {
-    "scheduledStartTime": "2026-11-29T16:30:00Z",
-    "activeLiveChatId": "Cg0KC0tIbWRLcWw1cTYwKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILS0htZEtxbDVxNjA"
+    "actualStartTime": "2026-11-29T16:31:06Z",
+    "actualEndTime": "2026-11-29T18:02:09Z",
+    "scheduledStartTime": "2026-11-29T16:30:00Z"
   }
 }
 {
@@ -20836,7 +20861,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "JOhFXhNAjqpckYxXGIIruD_zhYM",
+  "etag": "p45hUt9oWFP4zNv4j_R2904QQ-g",
   "id": "MB6uuXxb4N8",
   "snippet": {
     "publishedAt": "2022-10-20T15:57:00Z",
@@ -21750,7 +21775,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "LQNMd1nZBpIFy-RVyvM4Iclxybo",
+  "etag": "yqH4qZFwivPI690Da-oOR4-94MM",
   "id": "N5N7rP-lLng",
   "snippet": {
     "publishedAt": "2026-06-29T05:20:36Z",
@@ -21791,8 +21816,7 @@
     "localized": {
       "title": "The Feast of Saints Peter and Paul",
       "description": "June 28, 2026: The Feast of Saints Peter and Paul\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 562 -- The Apostles Peter and Paul\nPage 748 -- Creed\nPage 794 -- Anaphora of Saint James, Brother of the Lord\n\nFr. Dominique was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:00:15 Lighting of the Church\n00:05:23 Opening hymn\n00:15:31 Readings\n00:26:01 Homily\n00:37:32 Creed\n00:43:25 Anaphora of Saint James, Brother of the Lord\n01:01:06 Communion\n01:11:05 Announcements"
-    },
-    "defaultAudioLanguage": "en"
+    }
   },
   "contentDetails": {
     "duration": "PT1H24M56S",
@@ -22938,7 +22962,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Enw4wVwBk991lxykgHghp-Bb0Gs",
+  "etag": "rIknV_bRmdcBbeDXwdmysNJPUFY",
   "id": "P7ckeJr1M1o",
   "snippet": {
     "publishedAt": "2021-12-12T21:49:18Z",
@@ -23299,7 +23323,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "yThoZryUpGQeie_XRvrRayylR7o",
+  "etag": "6xACLpSPj57mp-dgjUwgC0f4Q-Y",
   "id": "PQgVi8XQnpU",
   "snippet": {
     "publishedAt": "2026-04-04T13:54:19Z",
@@ -23362,7 +23386,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "259",
+    "viewCount": "261",
     "likeCount": "4",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -23486,7 +23510,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "b325xusfBq2wSKf4IH1duCtJ1nw",
+  "etag": "aoWWMLzorgkqGSkDfBQwilS-xCc",
   "id": "Ps96xaG6594",
   "snippet": {
     "publishedAt": "2026-08-24T04:54:22Z",
@@ -23943,7 +23967,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "aVGVIgIUrCrtx_H-35WACYAx2OE",
+  "etag": "7zCXDAj2z8YonUxaxyK77EqqdWk",
   "id": "QY-bOnb4tWA",
   "snippet": {
     "publishedAt": "2021-12-04T17:57:31Z",
@@ -24680,7 +24704,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "DsSo5g3f_U8CExC5ZBZehm3DNFc",
+  "etag": "EQeTN2lyLyb3MffPxoWBBSA3KmQ",
   "id": "QpT95xSICik",
   "snippet": {
     "publishedAt": "2022-10-20T18:22:49Z",
@@ -24950,7 +24974,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "szFWDmrBAIjUKYuOHdQWELTbS2c",
+  "etag": "RBSyt4ZWCxERpZDrq7nHfo56v6U",
   "id": "R754icAwFn0",
   "snippet": {
     "publishedAt": "2020-04-11T15:19:01Z",
@@ -25136,7 +25160,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "DQA2_K2xEJhb04JPWTZwxib696c",
+  "etag": "jDMGI6QAixFaXcflN-YmcUV6jO8",
   "id": "RX_llECRxyA",
   "snippet": {
     "publishedAt": "2026-03-30T06:11:21Z",
@@ -25199,7 +25223,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "186",
+    "viewCount": "189",
     "likeCount": "6",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -25232,7 +25256,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "jIk8nf_HDuuL6aWg472Z0crgQFA",
+  "etag": "gS3SoomxsLd6un5Z0thXAjCCx7Y",
   "id": "RiuhG2QddQ8",
   "snippet": {
     "publishedAt": "2025-03-02T09:33:23Z",
@@ -25776,7 +25800,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "xSqLCYX5ohjjkDCf6V3nldQtdDg",
+  "etag": "KbakHNoJSZa51xwNPtEVhgdiJ1w",
   "id": "S36Sj3ivjO4",
   "snippet": {
     "publishedAt": "2020-03-21T15:39:58Z",
@@ -26227,7 +26251,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "yLYAdLqjGsWCFWH-1ifjVk6VF6U",
+  "etag": "9PzOfc8SrVUuXukp0bYtaXllK2g",
   "id": "ShNTjL9dP0g",
   "snippet": {
     "publishedAt": "2021-02-27T17:58:19Z",
@@ -26317,7 +26341,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "MftuciO73NR_c0qWieI7edBD7mA",
+  "etag": "2KpmxcfaVmCisEaxr1ad72kIFqQ",
   "id": "Sk2yMpFefd8",
   "snippet": {
     "publishedAt": "2025-05-15T18:18:20Z",
@@ -26407,7 +26431,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "3BO7uHw4QmFBhsogK9HbDbsWaIM",
+  "etag": "BWXqDrTEzsi4xJbqdV9S7ks_goc",
   "id": "SlvJvVdMyfc",
   "snippet": {
     "publishedAt": "2026-10-28T13:12:09Z",
@@ -26465,7 +26489,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1",
+    "viewCount": "2",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -26668,7 +26692,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Or679VpNzmnL5psWTX6zn-KRS6o",
+  "etag": "aaNemO6Kq2653-gCmAxOQ-E09ms",
   "id": "Sy2H4uCkzLQ",
   "snippet": {
     "publishedAt": "2019-08-26T17:24:42Z",
@@ -26846,7 +26870,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Mf6U38_FA7QH1Gr5xIpD-pzk3J4",
+  "etag": "5FrJ__ZSweCqPPLereacPGEe23U",
   "id": "T8odvCsTq0w",
   "snippet": {
     "publishedAt": "2023-12-08T15:50:13Z",
@@ -26937,7 +26961,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "0y_k3d_DuCREnt83vl0GkhfG21s",
+  "etag": "yaxhH27a5Y32rOrPfB_P4dlDU_0",
   "id": "TAxddwr0yMc",
   "snippet": {
     "publishedAt": "2020-03-19T04:51:21Z",
@@ -27298,7 +27322,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "LzcWkgaH5k_tFRmAvvGteV-fkrM",
+  "etag": "KayTNQy780Yxs2aQuEd1o8nMHKE",
   "id": "TTTgLJCB1II",
   "snippet": {
     "publishedAt": "2024-05-12T04:03:23Z",
@@ -27361,7 +27385,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "470",
+    "viewCount": "471",
     "likeCount": "9",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -28126,7 +28150,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "lzr1b9tAu_JQw2fCUi0YtBF3_jU",
+  "etag": "pFo6t8GTQyvuPkykskz_oalTqLc",
   "id": "USxbj9rT6lo",
   "snippet": {
     "publishedAt": "2021-12-02T17:04:40Z",
@@ -28487,7 +28511,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "jnKt-NBjosufKbbiwQgF6FgZVlA",
+  "etag": "u220G9iTrAjKnKRVtChIr1Ip5t8",
   "id": "V0g4NqH_nk4",
   "snippet": {
     "publishedAt": "2023-11-18T13:30:00Z",
@@ -28550,7 +28574,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "420",
+    "viewCount": "421",
     "likeCount": "9",
     "dislikeCount": "2",
     "favoriteCount": "0",
@@ -28669,7 +28693,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "GbqHzgXLZLMonCRFRk2Pihu_NbA",
+  "etag": "wzBBB82V7COTrfTpmg_9-xGmwdw",
   "id": "V4FNl8uD1Xc",
   "snippet": {
     "publishedAt": "2026-11-20T15:04:10Z",
@@ -28732,7 +28756,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "90",
+    "viewCount": "131",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -28747,38 +28771,15 @@
   "recordingDetails": {},
   "fileDetails": {
     "fileName": "Untitled design.mp4",
-    "fileSize": "173765371",
-    "fileType": "video",
-    "container": "mov",
-    "videoStreams": [
-      {
-        "widthPixels": 1920,
-        "heightPixels": 1080,
-        "frameRateFps": 30,
-        "aspectRatio": 1.7777777777777777,
-        "codec": "h264",
-        "bitrateBps": "1879011",
-        "vendor": "[0][0][0][0]"
-      }
-    ],
-    "audioStreams": [
-      {
-        "channelCount": 2,
-        "codec": "aac",
-        "bitrateBps": "62868",
-        "vendor": "[0][0][0][0]"
-      }
-    ],
-    "durationMs": "956600",
-    "bitrateBps": "1941879"
+    "fileSize": "173765371"
   },
   "processingDetails": {
     "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
+    "thumbnailsAvailability": "inProgress"
   }
 }
 {
@@ -28879,7 +28880,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "nOM3TkwFEo5ZWZMkeRpKhC8Jbzw",
+  "etag": "U8lGPB_BHost2fCtmg5NagbZfts",
   "id": "VDQa742RXIw",
   "snippet": {
     "publishedAt": "2020-09-28T18:42:14Z",
@@ -29239,7 +29240,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "sKC77TJYaK1yAyvSi0LfiScdBgE",
+  "etag": "AvfDsRP5539CvNscL0xb9rM-Omk",
   "id": "VrEiwEra-sg",
   "snippet": {
     "publishedAt": "2024-12-18T13:18:20Z",
@@ -29303,7 +29304,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "48",
+    "viewCount": "50",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -31695,7 +31696,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "F4Pv37GnCPYd1iJKaAsP9Y6TC7A",
+  "etag": "scA4Tb41l2hFf1YWNzKauucTR-Y",
   "id": "ZVvuUlbOcQo",
   "snippet": {
     "publishedAt": "2020-09-28T18:38:08Z",
@@ -31704,27 +31705,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CJCgjtgG&rs=AOn4CLDcrupf9HJRBdbK5tDUcWHpO0tplg",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CNii4dgG&rs=AOn4CLDOA9HudGakhsGRJkPp9TEMDcMcyA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLAFIHjS6EoaRvY8rzMrUVJoJi6G3Q",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLA8hCiuJCZpNzW-45Pk7AcCt8860g",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLBphiBDJvind7N0tRyK77b5FV-CsQ",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDPfGk9O9K8tD0AixS3LQg4WetSfg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLB4sBxlhrFgCtnWCQWOi7EzxULgAA",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLDpWRbGQWaTmUR-6WxKL0A5R5AJBA",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLCegi5q8UteCRxU0l8cspRjVOm_OQ",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDhhg7HmpKe1s-FgrwWgTy0ZZ4-Fw",
         "width": 1280,
         "height": 720
       }
@@ -31778,7 +31779,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "pycJp8vgrDm819STldJDQ-c7qz0",
+  "etag": "BUinwv-wJTlCWvvbmDePXdsVV1k",
   "id": "ZZz0eJYcbJM",
   "snippet": {
     "publishedAt": "2023-06-18T03:18:19Z",
@@ -32144,7 +32145,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Lrz1auiTUuXh-JQGUbPbyk1RC30",
+  "etag": "64N2svlVQwnAJ3pHYi7z6W4fha4",
   "id": "ZqBA_Lj_5ls",
   "snippet": {
     "publishedAt": "2026-04-13T07:08:38Z",
@@ -32207,7 +32208,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "869",
+    "viewCount": "870",
     "likeCount": "19",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -32240,7 +32241,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "DR9cBDa_u4Jnndn08HhLVdQ_p80",
+  "etag": "8kqdi68TjLeXubdNLnydkAUfPYQ",
   "id": "ZrrvH9-HaPk",
   "snippet": {
     "publishedAt": "2020-03-27T23:42:20Z",
@@ -33141,7 +33142,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "OOg-6dfzK1h7DgByj5lzSslTSeQ",
+  "etag": "tZfSphlE2rrOROWnNHZ1HufSqUk",
   "id": "aWXXGREXCDk",
   "snippet": {
     "publishedAt": "2020-04-10T23:43:17Z",
@@ -34147,7 +34148,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "bdXww181YjE7h39asAYxSjq9EVU",
+  "etag": "A8S6Q3GklvyGnfG4Y7SYaUrNcDk",
   "id": "c726YZ62seA",
   "snippet": {
     "publishedAt": "2025-12-29T06:01:41Z",
@@ -34211,7 +34212,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "122",
+    "viewCount": "123",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34605,7 +34606,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "EY6pJTzINz0p7Sjwblv8fDXgr4I",
+  "etag": "tOMidSrp6-XXMgTv6TDjsTBph98",
   "id": "cgCOzYh--7U",
   "snippet": {
     "publishedAt": "2022-10-31T16:38:47Z",
@@ -35233,7 +35234,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "KQZ0RuyLfalTPNs_GhiJl9nz2vg",
+  "etag": "RZHKmW7-zyQGTksMW3p6PXHo8cY",
   "id": "dSoM-NQpdgY",
   "snippet": {
     "publishedAt": "2026-04-10T17:33:34Z",
@@ -35296,7 +35297,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "9075",
+    "viewCount": "9088",
     "likeCount": "996",
     "dislikeCount": "9",
     "favoriteCount": "0",
@@ -36321,7 +36322,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "l9z6Ud-3gZKsyqLPw12E2JZIXjc",
+  "etag": "YkMp5F5rHAEigtR1xIiFO0Tv25A",
   "id": "euYcTWI6ZmY",
   "snippet": {
     "publishedAt": "2021-07-17T20:34:36Z",
@@ -36384,7 +36385,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "867",
+    "viewCount": "868",
     "likeCount": "26",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -36870,7 +36871,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "WfkhpVKdekfQvsBD5e4BWQNSjvU",
+  "etag": "SO1RM3Uk7RDmMzZtCvrZHavL-jc",
   "id": "fyUGgVol91U",
   "snippet": {
     "publishedAt": "2024-03-15T23:10:54Z",
@@ -36960,7 +36961,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "UWlEvU4eotcpQa0nQahxvzTZ7vg",
+  "etag": "Vb-4-0H4PLsvzhQyhgp91BADD2s",
   "id": "g338_ZgrJBs",
   "snippet": {
     "publishedAt": "2020-03-20T15:36:03Z",
@@ -37048,7 +37049,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "sVcv1ioOt6fq30hX8IR_ZvUguFA",
+  "etag": "WHg7ZAbHsug_J0kn5_KyF_9ERT4",
   "id": "g3N5-Aq8WXg",
   "snippet": {
     "publishedAt": "2026-07-27T04:52:24Z",
@@ -37057,27 +37058,27 @@
     "description": "July 26, 2026: 10th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 425 -- Sunday A (Glorious Pentecost)\nPage 748 -- Creed\nPage 774 -- Anaphora of Saint Peter, Head of the Apostles",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CJCgjtgG&rs=AOn4CLB1oHeey7uiOolxFEyHavNqQyzLQw",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CNii4dgG&rs=AOn4CLB7gLcaV4fPjlsHAfpSYiwdiFjU4w",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLB7u0tnpgJec8mw3UPT2sA52mXMQw",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDKBi5OAiAeZuHGqTqkfw1I2VXv9w",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLDaP8lmYD0Cwtjiib9ESFQ-WO7V2Q",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAQLw6RgbYtLy8y6cL1yJvpIidEbw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLCuUA9rSCVw57LJ5xTdvecydrBXCg",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLBOLURAxLSJv6sihNqoCsf6WR81kQ",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLApfSQOv_1s_W4v0AZQ4hH7UFJ-Gg",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDYTIKckoE_TdBfsiPXFrnU3NgzWw",
         "width": 1280,
         "height": 720
       }
@@ -37862,7 +37863,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "EzwuAy8OBY6w1kWB4ptls_FeYWE",
+  "etag": "1YBiWy3YaArNkHbHMHJKCC4Kv8I",
   "id": "gxe8yO4D0is",
   "snippet": {
     "publishedAt": "2020-04-12T15:53:32Z",
@@ -37925,7 +37926,7 @@
     "madeForKids": false
   },
   "statistics": {
-    "viewCount": "724",
+    "viewCount": "727",
     "likeCount": "20",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -38321,7 +38322,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "lO_aipbcGsVOnRWj1ADOY7FCAu8",
+  "etag": "bfZk5NN5jVnvL2gtHIwGDHvY9yE",
   "id": "hAsLgD2bT-Q",
   "snippet": {
     "publishedAt": "2020-04-05T15:57:58Z",
@@ -38409,7 +38410,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "LUzp_1F84P5eVxAfJbcHlr-wEu0",
+  "etag": "GdHAb-U_joudRKzxTaOHfd6TV3U",
   "id": "hDfreNlrQhk",
   "snippet": {
     "publishedAt": "2022-01-20T23:45:05Z",
@@ -38589,7 +38590,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "8MUIEcDoNzLHIjGh3cfl4sJl1Qw",
+  "etag": "WD2Yo0NWLZTduNtDK34fRyAc3Ak",
   "id": "hHemXBRPKlY",
   "snippet": {
     "publishedAt": "2020-03-22T14:44:42Z",
@@ -38949,7 +38950,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Gd7US2wteuaIFg6clc8Vf4l5sew",
+  "etag": "8CJ_eQ9aZ4k5dm_zRIhxqdDhz6I",
   "id": "hTi_jajnrZ4",
   "snippet": {
     "publishedAt": "2025-01-06T07:13:16Z",
@@ -39013,7 +39014,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "137",
+    "viewCount": "138",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -39135,7 +39136,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "oa-X8M9xQ9neEQlr8FTXPFG_SUI",
+  "etag": "L1g88361Iuhb2pD_HAJd0xchSoM",
   "id": "hYV5tAmwa9o",
   "snippet": {
     "publishedAt": "2021-09-25T21:29:38Z",
@@ -39320,7 +39321,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "PUEjJ9rLIZ0ximfkM2uhmXq4i3Q",
+  "etag": "XbL7jq6meOE3nw2vqoXiGsB1S_8",
   "id": "ho_kapDdpMc",
   "snippet": {
     "publishedAt": "2022-03-24T10:09:34Z",
@@ -40776,7 +40777,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Led09STVc2liVQT_fhOfHYOJGNk",
+  "etag": "S_voEuCUgVCXLrHx0Vg2gWwLMVQ",
   "id": "ijn98K1FKXE",
   "snippet": {
     "publishedAt": "2020-03-21T16:44:28Z",
@@ -40954,7 +40955,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Uigq0VfuPFFml19WFFS0QjyIAYw",
+  "etag": "-KruqZvCYz-9E1X6iCc5VyALLtI",
   "id": "irIJvBbfDkk",
   "snippet": {
     "publishedAt": "2022-11-24T20:31:42Z",
@@ -41017,7 +41018,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1538",
+    "viewCount": "1539",
     "likeCount": "48",
     "dislikeCount": "2",
     "favoriteCount": "0",
@@ -41586,7 +41587,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "F4pZ95o2DkzkLFSrPyb2qMq41YU",
+  "etag": "7PQ9w0f0Mg0LfJqsFYHTKxL36J8",
   "id": "jE9SeWrj8bU",
   "snippet": {
     "publishedAt": "2020-04-06T23:55:42Z",
@@ -41674,7 +41675,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Z6KHSs1u4IX0qq6wELkKlp9uj_Y",
+  "etag": "P75cv_sRmkk0ZPTBf8BIBKO05vg",
   "id": "jEIhRRyPjU8",
   "snippet": {
     "publishedAt": "2023-05-08T04:51:52Z",
@@ -42227,7 +42228,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "J4f3yJ-xeXAlEcP4izQp1TD6FYw",
+  "etag": "9u5oMK3M9ZNb0MqZ4DO5IDzBPro",
   "id": "jy9f_-9aSgc",
   "snippet": {
     "publishedAt": "2026-07-26T17:03:24Z",
@@ -42236,27 +42237,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CJCgjtgG&rs=AOn4CLAoQLbsnfbF4Nk584rSW68LrfKlKQ",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CNii4dgG&rs=AOn4CLDl1u4URovUPDAL-gTcw9ysP_gqIQ",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLAmKUTGa0IEw4oGqOPGZe1BQvpa7Q",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCqqsmASsaTTjf8mVq5Ne8x9nHNbw",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLDi9cNrjqf4e6AQ44qj13JzSQrD-Q",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCSQnGP3F-A9D4eRTTUp1sACm2x_g",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CJCgjtgG&rs=AOn4CLB37iLKc77gSgeZ_imKH5NOFXyR9w",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLA2qQRzCg7NujaiaGhhSRztK0E23w",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CJCgjtgG&rs=AOn4CLApTvWST7QHJZhSroyPzLVjUixu4w",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAHeZ_JgIvMhR0G9K5oYO6mwZWVDw",
         "width": 1280,
         "height": 720
       }
@@ -42316,7 +42317,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "KqrKYr4M5Fi1uIBsYXLc4jxy8qQ",
+  "etag": "_Xqbx1JmbUBNx8oh1h3i0NP78Is",
   "id": "jzK4Z4UAnso",
   "snippet": {
     "publishedAt": "2026-10-26T05:45:32Z",
@@ -42357,7 +42358,8 @@
     "localized": {
       "title": "Sunday of Christ the King",
       "description": "October 25, 2026: Sunday of Christ the King.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 606 -- The Exaltation of the Holy Cross \nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist\n\n\nBishop Gregory was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:02 Lighting of the church\n00:06:02 Opening hymn\n00:17:47 Readings\n00:29:53 Homily\n00:39:49 Creed\n00:46:12 Anaphora of Saint Mark the Evangelist\n01:04:15 Communion\n01:13:54 Announcements"
-    }
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
     "duration": "PT2H2M56S",
@@ -42379,7 +42381,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "167",
+    "viewCount": "173",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -42501,7 +42503,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "vdOLBdBmWyv4XheFvdgurkLy0RQ",
+  "etag": "0yMQTJby9IpZnI0RghLMKpDY9nU",
   "id": "kHP-lvWoNWc",
   "snippet": {
     "publishedAt": "2020-04-10T15:43:51Z",
@@ -42598,7 +42600,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "COhzINARr0s_N_SA3YzpaMJYf7I",
+  "etag": "IiSM_m1o_shAC1O5-5Uxp9AP5rI",
   "id": "kHdZzJTukms",
   "snippet": {
     "publishedAt": "2025-05-21T12:31:02Z",
@@ -42661,7 +42663,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "133",
+    "viewCount": "134",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -43236,7 +43238,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "7hkQTlX3y_2SwcULrT9Q2rhamkU",
+  "etag": "_pEFbURGvToOimJu7N-jqeNNqDc",
   "id": "kfuFRGiPH2c",
   "snippet": {
     "publishedAt": "2026-09-20T05:28:42Z",
@@ -43299,7 +43301,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "169",
+    "viewCount": "170",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -44137,7 +44139,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "dhGvExr4IzdhCuKed6CahSWydFs",
+  "etag": "Cd6uN0TBkyjZ21QZu_JPaTA7R34",
   "id": "lIPp17ggTd0",
   "snippet": {
     "publishedAt": "2022-03-24T10:09:38Z",
@@ -46393,7 +46395,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Q5ZfKbVyyoA_-tLynT80JoFlQnM",
+  "etag": "yK1NE2Xv9shQbQjtgGp-fMkqhGI",
   "id": "o6hP6Vcogfg",
   "snippet": {
     "publishedAt": "2026-09-24T14:39:22Z",
@@ -46483,7 +46485,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "iXdKp_iGMDfl2SX7tJEpP59wOXk",
+  "etag": "LYgx8c-mjjXxeSUJf1Gq84gxLV4",
   "id": "oFLTvEna0Yw",
   "snippet": {
     "publishedAt": "2024-12-17T13:36:16Z",
@@ -46547,7 +46549,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "57",
+    "viewCount": "58",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -47576,7 +47578,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "T3DM1yty57eLTyh_4O5hUFB8_4Q",
+  "etag": "fSmg3kWRGDrlyNx4cLZggoWv9dg",
   "id": "pWSBUKd2ltA",
   "snippet": {
     "publishedAt": "2020-03-28T00:42:37Z",
@@ -47664,7 +47666,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "4PMvn93iST3eL7BqDyVEIL598rQ",
+  "etag": "IVtBXRVqk3b7y5SfZ0P1DA4-7gc",
   "id": "pkfweTY0wHw",
   "snippet": {
     "publishedAt": "2021-09-12T22:10:19Z",
@@ -47727,7 +47729,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "248",
+    "viewCount": "249",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -47759,7 +47761,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "nZMgar-zvqHaq4dGKw0XcsKH7dM",
+  "etag": "mMEvS60YWdsbaDuFII598wnXu_I",
   "id": "pqupb_Ki5JE",
   "snippet": {
     "publishedAt": "2022-10-25T22:11:34Z",
@@ -48488,7 +48490,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Zdrm67V5kaPjcm5Lu3ub-SpbIFo",
+  "etag": "TpNB90CtQ2lI5VRS1pSRIAA3AJQ",
   "id": "q_mm2eoN4Cc",
   "snippet": {
     "publishedAt": "2026-07-13T05:15:37Z",
@@ -48529,10 +48531,11 @@
     "localized": {
       "title": "Eighth Sunday of Pentecost",
       "description": "July 12, 2026: 8th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/doc/sunday.pdf.\n\nPage 492 -- Sunday B (Glorious Pentecost)\nPage 748 -- Creed\nPage 876 -- Anaphora of Saint John Chrysostom\n\nMonsignor Dominique was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:02:50 Lighting of the church\n00:10:02 Opening hymn\n00:21:24 Readings\n00:31:09 Homily\n00:40:40 Creed\n00:46:38 Anaphora of Saint John Chrysostom\n01:05:06 Communion\n01:11:36 Announcements"
-    }
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
-    "duration": "PT1H19M",
+    "duration": "PT1H19M1S",
     "dimension": "2d",
     "definition": "hd",
     "caption": "false",
@@ -48559,8 +48562,7 @@
   },
   "topicDetails": {
     "topicCategories": [
-      "https://en.wikipedia.org/wiki/Religion",
-      "https://en.wikipedia.org/wiki/Society"
+      "https://en.wikipedia.org/wiki/Religion"
     ]
   },
   "recordingDetails": {},
@@ -49217,7 +49219,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "g-IF0vCMCdgAtkl9P5Ol1LBDwhI",
+  "etag": "MPZMZZgnDze-_a_vTkKC8g700aw",
   "id": "rJ5jFeUjrHw",
   "snippet": {
     "publishedAt": "2026-11-02T07:03:20Z",
@@ -49280,7 +49282,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "133",
+    "viewCount": "136",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -49674,7 +49676,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "DHnwvJh2B7JagesGVDV_L2DqO6Y",
+  "etag": "ulzAceNXZFO3uoNu7L0IKFbyImg",
   "id": "rsrBdz3lDLU",
   "snippet": {
     "publishedAt": "2026-11-09T06:06:17Z",
@@ -49737,7 +49739,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "202",
+    "viewCount": "215",
     "likeCount": "10",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -49751,35 +49753,15 @@
   "recordingDetails": {},
   "fileDetails": {
     "fileName": "livestream.str",
-    "fileSize": "652395387",
-    "fileType": "video",
-    "container": "webm",
-    "videoStreams": [
-      {
-        "widthPixels": 1920,
-        "heightPixels": 1080,
-        "frameRateFps": 30,
-        "aspectRatio": 1.7777777777777777,
-        "codec": "vp9",
-        "bitrateBps": "1201548"
-      }
-    ],
-    "audioStreams": [
-      {
-        "channelCount": 2,
-        "codec": "aac",
-        "bitrateBps": "128525"
-      }
-    ],
-    "bitrateBps": "1330073"
+    "fileSize": "652395387"
   },
   "processingDetails": {
     "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
+    "thumbnailsAvailability": "inProgress"
   },
   "liveStreamingDetails": {
     "actualStartTime": "2026-11-08T16:20:20Z",
@@ -50425,7 +50407,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "MD8yX2ougpEt-vnnQ6Uk4OMgS5w",
+  "etag": "fmUn4irAqYDGior3IcDv_y8QF80",
   "id": "sHs66W9CPTM",
   "snippet": {
     "publishedAt": "2021-10-04T19:52:52Z",
@@ -50605,7 +50587,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Jksu1fMnSdqpekFcLbEWNg8BmCw",
+  "etag": "JPDgK31_5F6J_gmF7hK9nM3K5J8",
   "id": "s_puNLSI8-0",
   "snippet": {
     "publishedAt": "2022-05-31T13:39:27Z",
@@ -50964,7 +50946,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "5CwHd646kqJkItdLf094XiV7a0k",
+  "etag": "Jo6A99o7L1XOplmual2yY2BU17k",
   "id": "t3JmKObk0UY",
   "snippet": {
     "publishedAt": "2025-01-29T17:36:14Z",
@@ -51027,7 +51009,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "144",
+    "viewCount": "147",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -51054,7 +51036,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "8JTP4dALrzcMNVBgAnv3ZLR4jDI",
+  "etag": "6KIgDzynj2EYbz73EAu5CenQLwM",
   "id": "t5w292Ig02I",
   "snippet": {
     "publishedAt": "2026-09-15T13:23:09Z",
@@ -51098,7 +51080,7 @@
     }
   },
   "contentDetails": {
-    "duration": "PT1H25M35S",
+    "duration": "PT1H25M36S",
     "dimension": "2d",
     "definition": "hd",
     "caption": "false",
@@ -51246,7 +51228,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Pm9E1U4XvhvqzS5MQDdvAXykQvA",
+  "etag": "KKgsZD7amhVO4vDQkYEOYbpsTEo",
   "id": "tRmveYfEK54",
   "snippet": {
     "publishedAt": "2019-08-26T18:00:15Z",
@@ -51701,7 +51683,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "r3mDusza4USATpfYfXmrh3mBstY",
+  "etag": "ePSe4Belm3nYGJ7bbWHMmUtXLVM",
   "id": "u2A0uDzWvGA",
   "snippet": {
     "publishedAt": "2022-03-24T10:09:23Z",
@@ -52057,7 +52039,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "kpuiVM8g-ddGci8eOYht3NcrN8c",
+  "etag": "x2FOr0SnlppC3Sh_Tw8H7vJbFL8",
   "id": "uRWj3bCiMGo",
   "snippet": {
     "publishedAt": "2022-09-02T23:26:38Z",
@@ -52327,7 +52309,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "w0xDwv6uhuPNhdJhbHmsZfB2D6k",
+  "etag": "i0c6jR5a_IS4m1pp-Y3i9G8AKUU",
   "id": "uta1pLrBrRk",
   "snippet": {
     "publishedAt": "2022-08-06T15:20:50Z",
@@ -52507,7 +52489,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "2WhzXMsGw50RslsjWb_FF5T6Vbg",
+  "etag": "IGF6uMNV8jt8GRt1DdjiWx7ZtqU",
   "id": "uwVAPxaeVNI",
   "snippet": {
     "publishedAt": "2025-04-26T14:11:32Z",
@@ -52565,7 +52547,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "564",
+    "viewCount": "566",
     "likeCount": "12",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -52687,7 +52669,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "1b4hA6atl2hziOlD1lSAserei_s",
+  "etag": "M_9GpTU-u4vHWaKPDH19HeDs_0A",
   "id": "vIOwfIFn_gQ",
   "snippet": {
     "publishedAt": "2019-08-26T17:18:24Z",
@@ -52866,36 +52848,36 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "WkZVYNVGJ7pL1WwGZnRvtxtTzlE",
+  "etag": "tNrk2MaiRxAPsqMRxWssHZ9pSBA",
   "id": "vclrQa6f94M",
   "snippet": {
-    "publishedAt": "2026-10-23T08:55:40Z",
+    "publishedAt": "2026-11-23T08:16:28Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Sunday of the Announcement to the Virgin Mary",
     "description": "November 22, 2026: The Announcement to the Virgin Mary, Second Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 27 -- The Announcement to the Virgin Mary\nPage 748 -- Creed\nPage 794 -- Anaphora of Saint James, Brother of the Lord\n\nFr. Nadim was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:49 Lighting of the church\n00:10:44 Opening hymn\n00:24:37 Readings\n00:35:01 Homily\n00:43:07 Creed\n00:48:38 Anaphora of Saint James, Brother of the Lord\n01:09:19 Communion\n01:16:46 Announcements",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/vclrQa6f94M/default.jpg?v=6adb210c",
+        "url": "https://i.ytimg.com/vi/vclrQa6f94M/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/vclrQa6f94M/mqdefault.jpg?v=6adb210c",
+        "url": "https://i.ytimg.com/vi/vclrQa6f94M/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/vclrQa6f94M/hqdefault.jpg?v=6adb210c",
+        "url": "https://i.ytimg.com/vi/vclrQa6f94M/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/vclrQa6f94M/sddefault.jpg?v=6adb210c",
+        "url": "https://i.ytimg.com/vi/vclrQa6f94M/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/vclrQa6f94M/maxresdefault.jpg?v=6adb210c",
+        "url": "https://i.ytimg.com/vi/vclrQa6f94M/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       }
@@ -52907,13 +52889,12 @@
     "localized": {
       "title": "Sunday of the Announcement to the Virgin Mary",
       "description": "November 22, 2026: The Announcement to the Virgin Mary, Second Sunday of Announcements\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 27 -- The Announcement to the Virgin Mary\nPage 748 -- Creed\nPage 794 -- Anaphora of Saint James, Brother of the Lord\n\nFr. Nadim was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:49 Lighting of the church\n00:10:44 Opening hymn\n00:24:37 Readings\n00:35:01 Homily\n00:43:07 Creed\n00:48:38 Anaphora of Saint James, Brother of the Lord\n01:09:19 Communion\n01:16:46 Announcements"
-    },
-    "defaultAudioLanguage": "en"
+    }
   },
   "contentDetails": {
-    "duration": "PT1H35M4S",
+    "duration": "PT1H35M21S",
     "dimension": "2d",
-    "definition": "sd",
+    "definition": "hd",
     "caption": "false",
     "licensedContent": false,
     "contentRating": {},
@@ -52921,7 +52902,7 @@
     "hasCustomThumbnail": true
   },
   "status": {
-    "uploadStatus": "uploaded",
+    "uploadStatus": "processed",
     "privacyStatus": "public",
     "license": "youtube",
     "embeddable": true,
@@ -52930,8 +52911,8 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "66",
-    "likeCount": "3",
+    "viewCount": "139",
+    "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -52943,10 +52924,11 @@
   },
   "recordingDetails": {},
   "fileDetails": {
-    "fileName": "livestream.str"
+    "fileName": "livestream.str",
+    "fileSize": "559682685"
   },
   "processingDetails": {
-    "processingStatus": "processing",
+    "processingStatus": "succeeded",
     "fileDetailsAvailability": "inProgress",
     "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
@@ -52961,7 +52943,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "iSf94z5_GC-Hlage_ALNPeRuyEk",
+  "etag": "0194PLJdF6m3iPpbw-hkEjJA4cE",
   "id": "vdQnKA6bsEE",
   "snippet": {
     "publishedAt": "2026-09-28T05:20:51Z",
@@ -53024,7 +53006,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "143",
+    "viewCount": "144",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -53326,7 +53308,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "uKBN0DHZy3z3-onxmN-7rSgMY-Q",
+  "etag": "2vc17u5sAE2o0CcLAcZhiR0bRxo",
   "id": "wF71i4kFX8w",
   "snippet": {
     "publishedAt": "2020-03-28T15:34:37Z",
@@ -53875,7 +53857,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Url33v9D0iHxzYaM2PgnFFYxACs",
+  "etag": "nd_W7lY4eT3ZNA2EzhUVuJtqETc",
   "id": "wopJSpRsUv0",
   "snippet": {
     "publishedAt": "2022-09-01T23:26:13Z",
@@ -54417,7 +54399,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Zdg-KD7uEQPOiezPVSsbbgIFjQs",
+  "etag": "-mSrLi9JfWGkKSQK7Lgd-ipp79Q",
   "id": "xBA83NxBos8",
   "snippet": {
     "publishedAt": "2020-05-30T00:08:19Z",
@@ -54480,7 +54462,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1430",
+    "viewCount": "1437",
     "likeCount": "27",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -54878,7 +54860,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ga1bZ9TdXJQ75RkHIdfgCuUY0Jw",
+  "etag": "xOtjLLJc1P1PZ9gfkqVWCw8cO_I",
   "id": "xlA3_3BhF1k",
   "snippet": {
     "publishedAt": "2026-04-06T05:46:38Z",
@@ -54941,7 +54923,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "232",
+    "viewCount": "234",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -55064,7 +55046,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "BeD-39UyStvzoVVrbVu3Sk3sPbQ",
+  "etag": "_R0uto_IO8sF5AJdyQ52Ni1U_cQ",
   "id": "xzMBiijvvn4",
   "snippet": {
     "publishedAt": "2026-03-05T14:52:21Z",
@@ -55127,7 +55109,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1393",
+    "viewCount": "1395",
     "likeCount": "79",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -55609,7 +55591,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "4x_Jn7vu6HXXWdluIqkWQf6SnlU",
+  "etag": "Z3WlKwoN9ckQ6e38hjzdV91c9qY",
   "id": "yhpCzYdtABU",
   "snippet": {
     "publishedAt": "2022-10-20T16:05:16Z",
@@ -56240,7 +56222,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "4qynkCBP00Zn6vGQ-3yR98j5XSk",
+  "etag": "D1huiNCvv9k4wUKMsrHI0IuoPLE",
   "id": "zHv7ZtdVu-Y",
   "snippet": {
     "publishedAt": "2026-01-08T16:01:04Z",
@@ -56518,7 +56500,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "677PEpyysHwm52LU3FngnRLKLq0",
+  "etag": "tu_U-s15_ncD-UQ9qxD-G7iwJzU",
   "id": "zNoKgz6sXy8",
   "snippet": {
     "publishedAt": "2021-01-24T20:21:14Z",
@@ -56608,7 +56590,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ZNQF9jLYbADdji3WNXuyGx3pBcY",
+  "etag": "lhxtUzuLJd4adcp0zgGwlDhMNJs",
   "id": "zP3U434imKA",
   "snippet": {
     "publishedAt": "2026-08-03T04:53:05Z",
@@ -56652,7 +56634,7 @@
     }
   },
   "contentDetails": {
-    "duration": "PT1H20M55S",
+    "duration": "PT1H20M56S",
     "dimension": "2d",
     "definition": "hd",
     "caption": "false",
@@ -56885,7 +56867,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Y0lVzza_PMmlRJShPxmMbqJkf9E",
+  "etag": "8vcFeIdP-J2c4I0X0AzYy7cDPL8",
   "id": "zc9Eumnjg4Q",
   "snippet": {
     "publishedAt": "2020-04-07T23:54:12Z",
@@ -57162,7 +57144,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "xVMUuURI7rwXb1QhRCxNr4q6GRQ",
+  "etag": "BK1dh2IXncXIIef5dqtX_I8Enek",
   "id": "znGJP1L5GwI",
   "snippet": {
     "publishedAt": "2022-10-25T21:52:33Z",
@@ -57253,7 +57235,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "r_LaYfpYLuWpfZ8H1As7y9xGLTM",
+  "etag": "tfjzvgw1sFX0dFhPRRfYAl5CTe0",
   "id": "zx0nfQArHF0",
   "snippet": {
     "publishedAt": "2026-11-03T14:30:31Z",
