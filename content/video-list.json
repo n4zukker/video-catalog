@@ -802,7 +802,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Q-4KlH2IFe9Mfxm6K_XmuQsjUGw",
+  "etag": "TEPbfuohHt6n0cnT8Obj8JuUWiM",
   "id": "0OHG09A6FSI",
   "snippet": {
     "publishedAt": "2024-01-02T05:52:43Z",
@@ -1519,7 +1519,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "WsWh5AlGGx2yx2MWUWiVlUUmVAc",
+  "etag": "ECmGdncVgffvG3imWqQPEvsV3s8",
   "id": "1N2L16ybigs",
   "snippet": {
     "publishedAt": "2026-10-28T14:42:30Z",
@@ -1577,7 +1577,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "15",
+    "viewCount": "16",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -3690,7 +3690,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "FjSdfNeedPxsEYdDXpXsPGk0cRw",
+  "etag": "pa5BU75KpMW80poLfvhlcGVtSS4",
   "id": "38zXitJCRWQ",
   "snippet": {
     "publishedAt": "2023-03-19T17:02:27Z",
@@ -3960,7 +3960,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "rmqpWRUwJDLjhRR9cBRN-P887XE",
+  "etag": "vMC-OtvrcXJV5gqKTPuqUmk0UZ4",
   "id": "3O9fQPuuhcs",
   "snippet": {
     "publishedAt": "2023-03-26T16:57:34Z",
@@ -6688,53 +6688,54 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "lcGm0YKV413wkDWOt7A5039VY9E",
+  "etag": "XdexUq7KgNLNMuyNrQhYRb9oQho",
   "id": "6e4EbvitC-M",
   "snippet": {
-    "publishedAt": "2026-11-20T00:24:46Z",
+    "publishedAt": "2026-12-14T06:33:56Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Sunday of the Revelation to Joseph",
-    "description": "December 13, 2026: The Revelation to Joseph\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 57 -- The Revelation to Joseph\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist",
+    "description": "December 13, 2026: The Revelation to Joseph\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 57 -- The Revelation to Joseph\nPage 748 -- Creed\nPage 856 -- Anaphora of Saint Sixtus, Pope of Rome\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:11 Lighting of the church\n00:13:11 Opening hymn\n00:24:03 Readings\n00:34:37 Homily\n00:44:27 Creed\n00:50:04 Anaphora of Saint Mark the Evangelist\n01:05:09 Communion\n01:14:33 Announcements",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/default.jpg?v=6aff934e",
+        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/mqdefault.jpg?v=6aff934e",
+        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/hqdefault.jpg?v=6aff934e",
+        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/sddefault.jpg?v=6aff934e",
+        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/maxresdefault.jpg?v=6aff934e",
+        "url": "https://i.ytimg.com/vi/6e4EbvitC-M/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       }
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "categoryId": "29",
-    "liveBroadcastContent": "upcoming",
+    "liveBroadcastContent": "none",
     "defaultLanguage": "en",
     "localized": {
       "title": "Sunday of the Revelation to Joseph",
-      "description": "December 13, 2026: The Revelation to Joseph\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 57 -- The Revelation to Joseph\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist"
-    }
+      "description": "December 13, 2026: The Revelation to Joseph\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 57 -- The Revelation to Joseph\nPage 748 -- Creed\nPage 856 -- Anaphora of Saint Sixtus, Pope of Rome\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:11 Lighting of the church\n00:13:11 Opening hymn\n00:24:03 Readings\n00:34:37 Homily\n00:44:27 Creed\n00:50:04 Anaphora of Saint Mark the Evangelist\n01:05:09 Communion\n01:14:33 Announcements"
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
-    "duration": "P0D",
+    "duration": "PT1H24M11S",
     "dimension": "2d",
-    "definition": "sd",
+    "definition": "hd",
     "caption": "false",
     "licensedContent": false,
     "contentRating": {},
@@ -6742,7 +6743,7 @@
     "hasCustomThumbnail": true
   },
   "status": {
-    "uploadStatus": "uploaded",
+    "uploadStatus": "processed",
     "privacyStatus": "public",
     "license": "youtube",
     "embeddable": true,
@@ -6751,8 +6752,8 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "119",
+    "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -6764,19 +6765,41 @@
   },
   "recordingDetails": {},
   "fileDetails": {
-    "fileName": "livestream.str"
+    "fileName": "livestream.str",
+    "fileSize": "647739844",
+    "fileType": "video",
+    "container": "webm",
+    "videoStreams": [
+      {
+        "widthPixels": 1920,
+        "heightPixels": 1080,
+        "frameRateFps": 30,
+        "aspectRatio": 1.7777777777777777,
+        "codec": "vp9",
+        "bitrateBps": "1640562"
+      }
+    ],
+    "audioStreams": [
+      {
+        "channelCount": 2,
+        "codec": "aac",
+        "bitrateBps": "128147"
+      }
+    ],
+    "bitrateBps": "1768709"
   },
   "processingDetails": {
-    "processingStatus": "processing",
-    "fileDetailsAvailability": "inProgress",
-    "processingIssuesAvailability": "inProgress",
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "inProgress"
+    "thumbnailsAvailability": "available"
   },
   "liveStreamingDetails": {
-    "scheduledStartTime": "2026-12-13T16:30:00Z",
-    "activeLiveChatId": "Cg0KCzZlNEVidml0Qy1NKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILNmU0RWJ2aXRDLU0"
+    "actualStartTime": "2026-12-13T16:20:46Z",
+    "actualEndTime": "2026-12-13T17:44:42Z",
+    "scheduledStartTime": "2026-12-13T16:30:00Z"
   }
 }
 {
@@ -7510,7 +7533,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "1cvuCiId_0ILjI_FYBoN_132ZYw",
+  "etag": "11_wAPHbMn69sU28G7S5xQyCeRo",
   "id": "71N7Q59lmiI",
   "snippet": {
     "publishedAt": "2025-08-18T05:41:15Z",
@@ -7696,7 +7719,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "uI6P37GjIVBFuE6jx0x4uwgAbMQ",
+  "etag": "Qc20Om7SJThggLhZuJ72E45N3yo",
   "id": "7ETmLT16e5Q",
   "snippet": {
     "publishedAt": "2026-11-16T05:58:30Z",
@@ -7759,7 +7782,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "124",
+    "viewCount": "126",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -8516,7 +8539,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "kIk4__WxhAirt1YcBlRIrWYQdo0",
+  "etag": "-r2g0g-sJ_ZhnLpJ7Ct5UBGQvTc",
   "id": "81_381MqCmw",
   "snippet": {
     "publishedAt": "2020-11-08T15:06:25Z",
@@ -8525,27 +8548,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CNii4dgG&rs=AOn4CLDzwzot_dpp3hGqD0TYbySY1q5GAw",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CPTagNkG&rs=AOn4CLC3ubV-NQdlOZDK9sXUX5XuaJcTmg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLC-F7VlkV83-WlGgUJrnQU9i43CdQ",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLAIkR2XwMaH2rIUHIsH-5NcMpxG7Q",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDNnqDWZQo9gxHAqXSlm1jgDGFIjQ",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDjTQq3ciAx9jhzDiz8KCBs740INw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLDa9F_xsBNV7yviOjYi12gtv3SwsQ",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLCTCPISonAjuqUCeVhIUPRQQr880A",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLByLf94kqLJYUoQZJn7NEPdb0Bo4A",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDYlRPhLNYLHpWVEDFtzzfFG3kI3Q",
         "width": 1280,
         "height": 720
       }
@@ -8696,7 +8719,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "zqIWcExOdQ7AnDTVtV2MhjFjwdo",
+  "etag": "BZBT4vJRby6vJV8pjNtXmGh0ZuE",
   "id": "8BHJ8MDFRlQ",
   "snippet": {
     "publishedAt": "2026-04-17T12:07:13Z",
@@ -8754,7 +8777,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "545",
+    "viewCount": "548",
     "likeCount": "15",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -9950,7 +9973,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "z-otCdrPOmQzHEf60lkw8UxYO-U",
+  "etag": "kL4m7vCMiCRs1pUS1ogOaGJ6zZk",
   "id": "9q9SqSq2rh4",
   "snippet": {
     "publishedAt": "2026-08-30T09:11:56Z",
@@ -10768,7 +10791,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "_kciOWjUBaQAxLUpJMVMFWUl44k",
+  "etag": "oUSKXYRzmEdJjZYyCIR_nzVitYQ",
   "id": "AsNLzlNX5zE",
   "snippet": {
     "publishedAt": "2026-07-26T16:57:39Z",
@@ -10777,27 +10800,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CNii4dgG&rs=AOn4CLDAOEDHW0a7-oiyeUziPdEPguqKkA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CPTagNkG&rs=AOn4CLACw7PG0U9KIjdBzpT7lECRtwvkGQ",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAf9tgf1RSMjKJ-ns63XJ7nbqTIkA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLD90o1H6wUTrRLYiCF_xIsPGJxMiA",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDHv3wIeusFJEgcPKgK3uKpj_ZVFQ",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDH5qCgcIV-8smUhuLxW9tK1qEKVA",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLCi70gmykiMtgsyu-QxLlvmi0xFrw",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLBKm3U1yDqMERA8mQ2qq5aYqyT_Pg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLBpE34KwC-EgateF4lMlgLr6qRh5w",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLBBUsVtURvIAOxF3uSU8o0KSdfkLQ",
         "width": 1280,
         "height": 720
       }
@@ -11399,6 +11422,123 @@
     "actualStartTime": "2026-05-31T15:23:17Z",
     "actualEndTime": "2026-05-31T16:57:45Z",
     "scheduledStartTime": "2026-05-31T15:30:00Z"
+  }
+}
+{
+  "kind": "youtube#video",
+  "etag": "NraHP4X9fVXXkl4HB0CyuGLEawk",
+  "id": "BcqGgJN1DEU",
+  "snippet": {
+    "publishedAt": "2026-12-09T14:22:52Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Feast of the Immaculate Conception",
+    "description": "December 8, 2026: The Immaculate Conception\nToday’s Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 521 – Commemoration of the Virgin Mary, Mother of God\nPage 748 – Creed\nPage 835 – Anaphora of Saint Mark the Evangelist\n\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:02:18 Lighting of the church\n00:09:03 Opening hymn\n00:18:09 Readings\n00:27:15 Homily\n00:36:16 Creed\n00:41:32 Anaphora of Saint Mark the Evangelist\n00:59:04 Communion\n01:07:13 Blessing with the icon",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/BcqGgJN1DEU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/BcqGgJN1DEU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/BcqGgJN1DEU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/BcqGgJN1DEU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/BcqGgJN1DEU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Feast of the Immaculate Conception",
+      "description": "December 8, 2026: The Immaculate Conception\nToday’s Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 521 – Commemoration of the Virgin Mary, Mother of God\nPage 748 – Creed\nPage 835 – Anaphora of Saint Mark the Evangelist\n\n\nMsgr. Dominique was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:02:18 Lighting of the church\n00:09:03 Opening hymn\n00:18:09 Readings\n00:27:15 Homily\n00:36:16 Creed\n00:41:32 Anaphora of Saint Mark the Evangelist\n00:59:04 Communion\n01:07:13 Blessing with the icon"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "PT1H17M5S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "187",
+    "likeCount": "4",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Religion",
+      "https://en.wikipedia.org/wiki/Society"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str",
+    "fileSize": "581951014",
+    "fileType": "video",
+    "container": "webm",
+    "videoStreams": [
+      {
+        "widthPixels": 1920,
+        "heightPixels": 1080,
+        "frameRateFps": 30,
+        "aspectRatio": 1.7777777777777777,
+        "codec": "vp9",
+        "bitrateBps": "3190590"
+      }
+    ],
+    "audioStreams": [
+      {
+        "channelCount": 2,
+        "codec": "aac",
+        "bitrateBps": "127917"
+      }
+    ],
+    "bitrateBps": "3318507"
+  },
+  "processingDetails": {
+    "processingStatus": "succeeded",
+    "fileDetailsAvailability": "available",
+    "processingIssuesAvailability": "available",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "available"
+  },
+  "liveStreamingDetails": {
+    "actualStartTime": "2026-12-09T00:26:48Z",
+    "actualEndTime": "2026-12-09T01:43:37Z",
+    "scheduledStartTime": "2026-12-09T00:30:00Z"
   }
 }
 {
@@ -13658,7 +13798,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "plV_1zD5v9pRq4qO6N4y3R_rd8w",
+  "etag": "ebxrmjZHi5P6MOPJAofs9L5p6G0",
   "id": "EPtAKHb-hgc",
   "snippet": {
     "publishedAt": "2021-05-02T22:58:20Z",
@@ -15094,13 +15234,13 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "uQNdd3WSFNxdGmHYEBT-wkXlP8c",
+  "etag": "ocKLB1aByz7HwlUjJ6_KvyvtDUM",
   "id": "G-MBdMO9S5Y",
   "snippet": {
     "publishedAt": "2026-12-07T06:06:32Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Sunday of the Birth of John the Baptist",
-    "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist",
+    "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist\n\nFr. Nadim was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:04:21 Lighting of the church\n00:14:51 Opening hymn\n00:24:26 Readings\n00:34:31 Homily\n00:41:23 Creed\n00:46:58 Anaphora of Saint Mark the Evangelist\n01:06:22 Communion\n01:13:51 Announcements",
     "thumbnails": {
       "default": {
         "url": "https://i.ytimg.com/vi/G-MBdMO9S5Y/default.jpg",
@@ -15134,7 +15274,7 @@
     "defaultLanguage": "en",
     "localized": {
       "title": "Sunday of the Birth of John the Baptist",
-      "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist"
+      "description": "December 6, 2026: The Birth of John the Baptist\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 48 -- The Birth of John the Baptist\nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist\n\nFr. Nadim was the main celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:04:21 Lighting of the church\n00:14:51 Opening hymn\n00:24:26 Readings\n00:34:31 Homily\n00:41:23 Creed\n00:46:58 Anaphora of Saint Mark the Evangelist\n01:06:22 Communion\n01:13:51 Announcements"
     },
     "defaultAudioLanguage": "en"
   },
@@ -15158,7 +15298,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "108",
+    "viewCount": "118",
     "likeCount": "4",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -15848,7 +15988,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "95VdLv_miHtLprrDy94gmejOOEc",
+  "etag": "w8f8PeMyCGdYnh2CJJhP87OaZPk",
   "id": "GcYSiw5S4MA",
   "snippet": {
     "publishedAt": "2020-04-23T11:11:29Z",
@@ -15857,27 +15997,27 @@
     "description": "Text: http://ololc.org/doc/sunday.pdf\n\n\nBulletin: http://ololc.org/doc/200419-bulletin.pdf",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CNii4dgG&rs=AOn4CLDEiCSSL9BU0zInRFBlCVHywub08w",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CPTagNkG&rs=AOn4CLCGdNHwkBSbEcUCbT6_YDklJzktAA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCOocDon_1bPJoYj-o77GRDm7fyRw",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLCEKgJPNbC8xmpPcr6Ln7sIX7MYHQ",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDPqRvp6jQup-53muMCPICs-ywggw",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLAnhdLcNvLwg3RNfppgcau6ELdPtA",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLBI3RrX15EOHZ6qxN8U9QBAJqh7bg",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLB_m8HUcQiSevgSPJ4ltQBM61pAIg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDLxqJr4FouvQOSFhVdBt5OIx9bTA",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLBGdwZrzWDPRpmplIb47lIK4pafgg",
         "width": 1280,
         "height": 720
       }
@@ -16565,7 +16705,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "L3jwEzgTfVJYTVIlv3qqx2qyz4g",
+  "etag": "i6IOEHeUf0RlsLJEYiqLWNM6rbQ",
   "id": "H6YSkhw14GE",
   "snippet": {
     "publishedAt": "2026-07-20T05:01:39Z",
@@ -18660,7 +18800,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "1_Cr8jxaBzPS_29zS4nz9vidc8o",
+  "etag": "P_g3IZTRKirgkS9MogegOQ4tzzM",
   "id": "JFYlSk810AI",
   "snippet": {
     "publishedAt": "2026-10-19T04:47:23Z",
@@ -18723,7 +18863,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "154",
+    "viewCount": "155",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -19664,7 +19804,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "zShUxFgySUrEWVACfDCqvErtf2I",
+  "etag": "LjxAQDyoYrTWVZp_xLN1pWkVoYE",
   "id": "K8oLQ__3hBE",
   "snippet": {
     "publishedAt": "2020-04-04T00:05:04Z",
@@ -19752,7 +19892,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "jZm0ptgjnbDJBIjL_Hz8slMiLE4",
+  "etag": "sndnPlzpzAZiSSAxf_9MzDXI5Dk",
   "id": "KHmdKql5q60",
   "snippet": {
     "publishedAt": "2026-11-30T06:01:50Z",
@@ -19815,7 +19955,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "141",
+    "viewCount": "144",
     "likeCount": "8",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -19829,35 +19969,15 @@
   "recordingDetails": {},
   "fileDetails": {
     "fileName": "livestream.str",
-    "fileSize": "443695164",
-    "fileType": "video",
-    "container": "webm",
-    "videoStreams": [
-      {
-        "widthPixels": 1920,
-        "heightPixels": 1080,
-        "frameRateFps": 30,
-        "aspectRatio": 1.7777777777777777,
-        "codec": "vp9",
-        "bitrateBps": "2456260"
-      }
-    ],
-    "audioStreams": [
-      {
-        "channelCount": 2,
-        "codec": "aac",
-        "bitrateBps": "129608"
-      }
-    ],
-    "bitrateBps": "2585868"
+    "fileSize": "443695164"
   },
   "processingDetails": {
     "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
+    "thumbnailsAvailability": "inProgress"
   },
   "liveStreamingDetails": {
     "actualStartTime": "2026-11-29T16:31:06Z",
@@ -21960,7 +22080,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "6cSsB6jlrVF92QaRMUPOwrXHJg0",
+  "etag": "UIsX0xgfFfzKU4udJeTXC84iVeM",
   "id": "NFZSf70CuKM",
   "snippet": {
     "publishedAt": "2026-10-05T05:01:40Z",
@@ -22023,7 +22143,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "123",
+    "viewCount": "124",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -23510,7 +23630,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "aoWWMLzorgkqGSkDfBQwilS-xCc",
+  "etag": "isVXFXOIzC14GgBUQXu_sS6GsQ4",
   "id": "Ps96xaG6594",
   "snippet": {
     "publishedAt": "2026-08-24T04:54:22Z",
@@ -27868,7 +27988,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "u9YHlafp05ZQ6cbAt7qe1tardYU",
+  "etag": "E4k2vvNN4R6E5Dej4VrvA-D4KKY",
   "id": "UJXLXbETHi4",
   "snippet": {
     "publishedAt": "2026-10-18T05:43:11Z",
@@ -28693,7 +28813,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "wzBBB82V7COTrfTpmg_9-xGmwdw",
+  "etag": "IofqsmMl66PiFS9aJ4Y0f0wV8ro",
   "id": "V4FNl8uD1Xc",
   "snippet": {
     "publishedAt": "2026-11-20T15:04:10Z",
@@ -28756,7 +28876,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "131",
+    "viewCount": "135",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -29240,7 +29360,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "AvfDsRP5539CvNscL0xb9rM-Omk",
+  "etag": "nTsi8AXcqT9sw08QRMTTMpqIEiI",
   "id": "VrEiwEra-sg",
   "snippet": {
     "publishedAt": "2024-12-18T13:18:20Z",
@@ -29304,7 +29424,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "50",
+    "viewCount": "51",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -29512,7 +29632,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "xMTuhLAboi9_1MMbh0mQ3xilh1g",
+  "etag": "7sFLutPNjAJE4OZsSCCAcHXd7IY",
   "id": "WGQXH7Edj9E",
   "snippet": {
     "publishedAt": "2026-09-14T05:19:52Z",
@@ -29575,7 +29695,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "155",
+    "viewCount": "157",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -29974,7 +30094,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "n17SL9IznhBA_ZEPlESD265ECaU",
+  "etag": "Hm9AqVyKAuX2h9opcTgobSmDoCc",
   "id": "WyVb3t1ExgE",
   "snippet": {
     "publishedAt": "2026-08-17T06:14:19Z",
@@ -31425,7 +31545,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Ift2b6Wt0ZaEvv8c91IhLxIC2z4",
+  "etag": "FyazwtYTBReDYwKXVQq5wh_zko4",
   "id": "ZEP_u6ocArw",
   "snippet": {
     "publishedAt": "2023-05-01T05:01:25Z",
@@ -31696,7 +31816,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "scA4Tb41l2hFf1YWNzKauucTR-Y",
+  "etag": "WUb-iNKy-SaHGQGG0nXdu6S86ww",
   "id": "ZVvuUlbOcQo",
   "snippet": {
     "publishedAt": "2020-09-28T18:38:08Z",
@@ -31705,27 +31825,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CNii4dgG&rs=AOn4CLDOA9HudGakhsGRJkPp9TEMDcMcyA",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CPTagNkG&rs=AOn4CLCvp_WjVYQ8RPWwda3Z3tRHMJ4zmw",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLA8hCiuJCZpNzW-45Pk7AcCt8860g",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLB112EwWkSSZE73-ONna09aRKOIog",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDPfGk9O9K8tD0AixS3LQg4WetSfg",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLAlqLKt0jt46RRxCvzrHWPLoYA0hw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLDpWRbGQWaTmUR-6WxKL0A5R5AJBA",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLALi6fzSbgjMgTEwz4pUjvRTVTjaQ",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDhhg7HmpKe1s-FgrwWgTy0ZZ4-Fw",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDZQWz-1WNy9OtZexnvmGPRkRcm5Q",
         "width": 1280,
         "height": 720
       }
@@ -34148,7 +34268,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "A8S6Q3GklvyGnfG4Y7SYaUrNcDk",
+  "etag": "rAdjPkEEpw-aO1QwcFw56_5J3Yk",
   "id": "c726YZ62seA",
   "snippet": {
     "publishedAt": "2025-12-29T06:01:41Z",
@@ -34212,7 +34332,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "123",
+    "viewCount": "124",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -34872,7 +34992,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "9Iw6WFzD_RQg1hh4cOmlM_pg-iY",
+  "etag": "xBm8gObsKUw5HhtSswZl6KFx7B8",
   "id": "d8Pw-IBRt6A",
   "snippet": {
     "publishedAt": "2024-08-19T05:02:01Z",
@@ -35143,7 +35263,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "BhpUYk0DZUKv4TRlqJz5ySlphWU",
+  "etag": "f7X7YvclkCl7lbVUZe_oYal75vQ",
   "id": "dK2dA1Tn57s",
   "snippet": {
     "publishedAt": "2026-03-23T05:22:14Z",
@@ -35234,7 +35354,107 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "RZHKmW7-zyQGTksMW3p6PXHo8cY",
+  "etag": "PZcJgnWmqVSPwwMO-T44IAUcr8M",
+  "id": "dLfpmPBzK4I",
+  "snippet": {
+    "publishedAt": "2026-12-14T17:17:42Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tamara.\nReflection by Subdeacon Norbert\n\nSeventh prayer – Dec. 21: (modern)\n\nO  Lord,  you  are  one  person  who  has  two  natures,  and \nhave taught us what you have heard from the Father. We \nimplore you, through your pure nativity and through the \nintercession of your Mother and Saint Joseph, your chosen \none,  to  grant  us  a  living  faith  and  good  works  in \naccordance  with  that  faith.  Do  not  permit  us  to  lose  the \nreward of our faith because of our wrong doings, but may \nwe bear the fruits of true faith and good works. Amen.\n\nSeventh oration – Dec. 21: (classic)\n\n0 You Who are One person but also have the Nature of man\nYou Who have told us what You have heard from the Father;\n\nWe beseech You, through Your Pure Nativity and the intercession of Your Mother and Saint Joseph, Your Chosen One\nto grant us an ardent belief in Your teachings and good acts to harmonize with them.\nDo not permit us to lose the reward of our faith because of our own wrong doings.\nRather, make our lives fruitful in beliefs and good works.\n\nAmen\n\nReflection by Subdeacon Norbert",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg?v=6b2024b8",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg?v=6b2024b8",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg?v=6b2024b8",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg?v=6b2024b8",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg?v=6b2024b8",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg?v=6b2024b8",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tamara.\nReflection by Subdeacon Norbert\n\nSeventh prayer – Dec. 21: (modern)\n\nO  Lord,  you  are  one  person  who  has  two  natures,  and \nhave taught us what you have heard from the Father. We \nimplore you, through your pure nativity and through the \nintercession of your Mother and Saint Joseph, your chosen \none,  to  grant  us  a  living  faith  and  good  works  in \naccordance  with  that  faith.  Do  not  permit  us  to  lose  the \nreward of our faith because of our wrong doings, but may \nwe bear the fruits of true faith and good works. Amen.\n\nSeventh oration – Dec. 21: (classic)\n\n0 You Who are One person but also have the Nature of man\nYou Who have told us what You have heard from the Father;\n\nWe beseech You, through Your Pure Nativity and the intercession of Your Mother and Saint Joseph, Your Chosen One\nto grant us an ardent belief in Your teachings and good acts to harmonize with them.\nDo not permit us to lose the reward of our faith because of our own wrong doings.\nRather, make our lives fruitful in beliefs and good works.\n\nAmen\n\nReflection by Subdeacon Norbert"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-22T00:30:00Z",
+    "activeLiveChatId": "Cg0KC2RMZnBtUEJ6SzRJKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILZExmcG1QQnpLNEk"
+  }
+}
+{
+  "kind": "youtube#video",
+  "etag": "oXtG1htSXvA7l6HtaOR-nLONzGc",
   "id": "dSoM-NQpdgY",
   "snippet": {
     "publishedAt": "2026-04-10T17:33:34Z",
@@ -35297,7 +35517,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "9088",
+    "viewCount": "9089",
     "likeCount": "996",
     "dislikeCount": "9",
     "favoriteCount": "0",
@@ -37049,7 +37269,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "WHg7ZAbHsug_J0kn5_KyF_9ERT4",
+  "etag": "LMCN-vBXu16jasvkNfQg7-6nMSo",
   "id": "g3N5-Aq8WXg",
   "snippet": {
     "publishedAt": "2026-07-27T04:52:24Z",
@@ -37058,27 +37278,27 @@
     "description": "July 26, 2026: 10th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 425 -- Sunday A (Glorious Pentecost)\nPage 748 -- Creed\nPage 774 -- Anaphora of Saint Peter, Head of the Apostles",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CNii4dgG&rs=AOn4CLB7gLcaV4fPjlsHAfpSYiwdiFjU4w",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CPTagNkG&rs=AOn4CLBbcskW5Ab21itfSY7LAaS5I4Kffw",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDKBi5OAiAeZuHGqTqkfw1I2VXv9w",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLBAQ4YR7ogU5t49hboESmVpeWyBiA",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAQLw6RgbYtLy8y6cL1yJvpIidEbw",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLBQT444oPUVjmP82JI-QAoEdjAuyg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLBOLURAxLSJv6sihNqoCsf6WR81kQ",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLDCTM0F1136swDH0g5UX38L6vxjsA",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLDYTIKckoE_TdBfsiPXFrnU3NgzWw",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLBMnM7qFyVuwT1q8P3FuQoC6OpkZg",
         "width": 1280,
         "height": 720
       }
@@ -40955,7 +41175,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "-KruqZvCYz-9E1X6iCc5VyALLtI",
+  "etag": "KxkJV1g3-_ol75CUKFvCtigf4Z4",
   "id": "irIJvBbfDkk",
   "snippet": {
     "publishedAt": "2022-11-24T20:31:42Z",
@@ -41018,7 +41238,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1539",
+    "viewCount": "1540",
     "likeCount": "48",
     "dislikeCount": "2",
     "favoriteCount": "0",
@@ -42228,7 +42448,106 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "9u5oMK3M9ZNb0MqZ4DO5IDzBPro",
+  "etag": "2U3CkACYvyRHRAElo67yAs7O_fI",
+  "id": "jnBAmFso5iw",
+  "snippet": {
+    "publishedAt": "2026-12-14T16:49:01Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jason.\nReflection by Abouna Nadim\n\nFourth prayer -- Dec. 18: (modern)\n\nO  Lord,  Wine  of  the  Virgins  and  Lily  of  Purity,  through \nyour body all bodies are purified and all souls are clothed \nin chastity. By dwelling in the womb of your mother, you \nhave  made  her  the  most  pure  and  glorious  of  all  virgins. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  mother  and  Saint  Joseph,  your \nchosen one, to make our souls and bodies chaste and our \nthoughts and actions pure, that we may serve you all the \ndays of our lives. Amen.  \n\n\n\nFourth oration -- Dec. 18: (classic)\n\n0 Wine of Virgins and Lily of Purity,\nWho by a touch of Your hand heals the body and cleanses the soul;\nWho by dwelling in the womb of Your Mother has made her the purest of the pure and most admirable among virgins;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us to be pure in soul and body and clean in act clean and thought,\nthat we may serve You with a clean heart and pure body all the days of our lives.\n\nAmen\n\nReflection by Abouna Nadim",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/default.jpg?v=6b201dfe",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/mqdefault.jpg?v=6b201dfe",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/hqdefault.jpg?v=6b201dfe",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/sddefault.jpg?v=6b201dfe",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/maxresdefault.jpg?v=6b201dfe",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/uhddefault.jpg?v=6b201dfe",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jason.\nReflection by Abouna Nadim\n\nFourth prayer -- Dec. 18: (modern)\n\nO  Lord,  Wine  of  the  Virgins  and  Lily  of  Purity,  through \nyour body all bodies are purified and all souls are clothed \nin chastity. By dwelling in the womb of your mother, you \nhave  made  her  the  most  pure  and  glorious  of  all  virgins. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  mother  and  Saint  Joseph,  your \nchosen one, to make our souls and bodies chaste and our \nthoughts and actions pure, that we may serve you all the \ndays of our lives. Amen.  \n\n\n\nFourth oration -- Dec. 18: (classic)\n\n0 Wine of Virgins and Lily of Purity,\nWho by a touch of Your hand heals the body and cleanses the soul;\nWho by dwelling in the womb of Your Mother has made her the purest of the pure and most admirable among virgins;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us to be pure in soul and body and clean in act clean and thought,\nthat we may serve You with a clean heart and pure body all the days of our lives.\n\nAmen\n\nReflection by Abouna Nadim"
+    }
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": false,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-19T00:30:00Z",
+    "activeLiveChatId": "Cg0KC2puQkFtRnNvNWl3KicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILam5CQW1Gc281aXc"
+  }
+}
+{
+  "kind": "youtube#video",
+  "etag": "mXMLT8Fjb9eWqmaQC2IdLViyIL4",
   "id": "jy9f_-9aSgc",
   "snippet": {
     "publishedAt": "2026-07-26T17:03:24Z",
@@ -42237,27 +42556,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CNii4dgG&rs=AOn4CLDl1u4URovUPDAL-gTcw9ysP_gqIQ",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CPTagNkG&rs=AOn4CLCyBfcsYj8-hXcA4ipYiUAiGcOs0g",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCqqsmASsaTTjf8mVq5Ne8x9nHNbw",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDMoKtgxqGC6eJ1jRBFT6RIZDyLiw",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CNii4dgG&rs=AOn4CLCSQnGP3F-A9D4eRTTUp1sACm2x_g",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CPTagNkG&rs=AOn4CLCD1afj_YJU2Vm0LOF54Be70MddQw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CNii4dgG&rs=AOn4CLA2qQRzCg7NujaiaGhhSRztK0E23w",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CPTagNkG&rs=AOn4CLBBk2gIHp21ekMxzZTvI7uDlXgI2A",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CNii4dgG&rs=AOn4CLAHeZ_JgIvMhR0G9K5oYO6mwZWVDw",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CPTagNkG&rs=AOn4CLDye8mFl0bwuM-bcpJQkiT5z1VIcQ",
         "width": 1280,
         "height": 720
       }
@@ -42317,7 +42636,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "_Xqbx1JmbUBNx8oh1h3i0NP78Is",
+  "etag": "Xc6nCfXiIyYv4psP55ueRnsEmkw",
   "id": "jzK4Z4UAnso",
   "snippet": {
     "publishedAt": "2026-10-26T05:45:32Z",
@@ -42358,8 +42677,7 @@
     "localized": {
       "title": "Sunday of Christ the King",
       "description": "October 25, 2026: Sunday of Christ the King.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 606 -- The Exaltation of the Holy Cross \nPage 748 -- Creed\nPage 835 -- Anaphora of Saint Mark the Evangelist\n\n\nBishop Gregory was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:01:02 Lighting of the church\n00:06:02 Opening hymn\n00:17:47 Readings\n00:29:53 Homily\n00:39:49 Creed\n00:46:12 Anaphora of Saint Mark the Evangelist\n01:04:15 Communion\n01:13:54 Announcements"
-    },
-    "defaultAudioLanguage": "en"
+    }
   },
   "contentDetails": {
     "duration": "PT2H2M56S",
@@ -42381,7 +42699,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "173",
+    "viewCount": "182",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -45216,7 +45534,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "HsJtbveozKCXukf9q2K1Ta1qGjw",
+  "etag": "8drmPLrukwJ51rhIYLZtEM-Co30",
   "id": "mZIUzkZO36Q",
   "snippet": {
     "publishedAt": "2022-07-17T16:59:50Z",
@@ -45483,6 +45801,106 @@
     "actualStartTime": "2021-12-16T00:28:48Z",
     "actualEndTime": "2021-12-16T03:38:50Z",
     "scheduledStartTime": "2021-12-16T00:30:00Z"
+  }
+}
+{
+  "kind": "youtube#video",
+  "etag": "Gqj7MD8xhaDO3AUQ4WyC57SnM0o",
+  "id": "miLoBXuouPI",
+  "snippet": {
+    "publishedAt": "2026-12-14T16:58:29Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Mia.\nReflection by Abouna Dominique.\n\nFourth prayer -- Dec. 19: (modern)\nO Mighty One, seated in the heavenly heights,\nyou left the glory  of  your divinity and loved the lowliness \nof our human nature to become our model of humility and \nlowliness.  We  implore  you,  through  your  pure  nativity \nand  through  the  intercession  of  your  Mother  and  Saint \nJoseph, your chosen one, to give us humility of heart and \nthe  denial  of  ourselves,  that  we  may  remove  all  pride \nwhich  prevents  us  from  knowing  you.  We  would  then \nrealize the weakness of our condition and glorify you, for \nyou  alone  are  holy  and  great  is  your  name.  To  you  be \nglory, power, and strength. Amen.\n\nFourth prayer -- Dec. 19: (classic)\n\nO Most High, by nature supreme and outranking all men and all things,\nWho has left the magnificence of Your Divinity\nand loved the lowliness of our humanity to become for us a\nmodel in humility and lowliness;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us humility of heart and an accurate estimation of ourselves.\nHelp us to conquer every show of false pride, which would have us choose\nour own whims rather than Your Will.\nMay we realize that, compared to You, we are little indeed.\nGlory be to You, for You alone are holy and great is Your Name.\nTo You be Glory, Magnificence and Power!\n\nAmen\n\nReflection by Abouna Dominique.",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/default.jpg?v=6b202037",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/mqdefault.jpg?v=6b202037",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/hqdefault.jpg?v=6b202037",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/sddefault.jpg?v=6b202037",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/maxresdefault.jpg?v=6b202037",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/uhddefault.jpg?v=6b202037",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Mia.\nReflection by Abouna Dominique.\n\nFourth prayer -- Dec. 19: (modern)\nO Mighty One, seated in the heavenly heights,\nyou left the glory  of  your divinity and loved the lowliness \nof our human nature to become our model of humility and \nlowliness.  We  implore  you,  through  your  pure  nativity \nand  through  the  intercession  of  your  Mother  and  Saint \nJoseph, your chosen one, to give us humility of heart and \nthe  denial  of  ourselves,  that  we  may  remove  all  pride \nwhich  prevents  us  from  knowing  you.  We  would  then \nrealize the weakness of our condition and glorify you, for \nyou  alone  are  holy  and  great  is  your  name.  To  you  be \nglory, power, and strength. Amen.\n\nFourth prayer -- Dec. 19: (classic)\n\nO Most High, by nature supreme and outranking all men and all things,\nWho has left the magnificence of Your Divinity\nand loved the lowliness of our humanity to become for us a\nmodel in humility and lowliness;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us humility of heart and an accurate estimation of ourselves.\nHelp us to conquer every show of false pride, which would have us choose\nour own whims rather than Your Will.\nMay we realize that, compared to You, we are little indeed.\nGlory be to You, for You alone are holy and great is Your Name.\nTo You be Glory, Magnificence and Power!\n\nAmen\n\nReflection by Abouna Dominique."
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-20T00:30:00Z",
+    "activeLiveChatId": "Cg0KC21pTG9CWHVvdVBJKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILbWlMb0JYdW91UEk"
   }
 }
 {
@@ -48490,7 +48908,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "TpNB90CtQ2lI5VRS1pSRIAA3AJQ",
+  "etag": "yBt5hwictvvpY2y9zMTPtSlVboM",
   "id": "q_mm2eoN4Cc",
   "snippet": {
     "publishedAt": "2026-07-13T05:15:37Z",
@@ -48531,8 +48949,7 @@
     "localized": {
       "title": "Eighth Sunday of Pentecost",
       "description": "July 12, 2026: 8th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/doc/sunday.pdf.\n\nPage 492 -- Sunday B (Glorious Pentecost)\nPage 748 -- Creed\nPage 876 -- Anaphora of Saint John Chrysostom\n\nMonsignor Dominique was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:02:50 Lighting of the church\n00:10:02 Opening hymn\n00:21:24 Readings\n00:31:09 Homily\n00:40:40 Creed\n00:46:38 Anaphora of Saint John Chrysostom\n01:05:06 Communion\n01:11:36 Announcements"
-    },
-    "defaultAudioLanguage": "en"
+    }
   },
   "contentDetails": {
     "duration": "PT1H19M1S",
@@ -49219,7 +49636,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "MPZMZZgnDze-_a_vTkKC8g700aw",
+  "etag": "8o7n4xPzIpmjoKFEAHvCpAIS5Kc",
   "id": "rJ5jFeUjrHw",
   "snippet": {
     "publishedAt": "2026-11-02T07:03:20Z",
@@ -49263,7 +49680,7 @@
     }
   },
   "contentDetails": {
-    "duration": "PT1H24M55S",
+    "duration": "PT1H24M56S",
     "dimension": "2d",
     "definition": "hd",
     "caption": "false",
@@ -49282,7 +49699,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "136",
+    "viewCount": "138",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -49676,7 +50093,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ulzAceNXZFO3uoNu7L0IKFbyImg",
+  "etag": "9RhNENzSCZdzQrFdyXL5bIt0d84",
   "id": "rsrBdz3lDLU",
   "snippet": {
     "publishedAt": "2026-11-09T06:06:17Z",
@@ -49739,7 +50156,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "215",
+    "viewCount": "220",
     "likeCount": "10",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -51036,7 +51453,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "6KIgDzynj2EYbz73EAu5CenQLwM",
+  "etag": "pdY7VEfgfWP6iAuto8HTLV1WG_w",
   "id": "t5w292Ig02I",
   "snippet": {
     "publishedAt": "2026-09-15T13:23:09Z",
@@ -51099,7 +51516,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "289",
+    "viewCount": "291",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -51768,7 +52185,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "h1GRAtK7U9pQjLHd15CRlR_s6DM",
+  "etag": "95Za3UGK8IZ7khsX4Oah5dll4nA",
   "id": "uD2au5j3rJg",
   "snippet": {
     "publishedAt": "2025-04-14T05:54:40Z",
@@ -51832,7 +52249,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "200",
+    "viewCount": "201",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -52943,7 +53360,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "0194PLJdF6m3iPpbw-hkEjJA4cE",
+  "etag": "HwYbH50VazXigzUUCdXzC2xwiJY",
   "id": "vdQnKA6bsEE",
   "snippet": {
     "publishedAt": "2026-09-28T05:20:51Z",
@@ -54399,7 +54816,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "-mSrLi9JfWGkKSQK7Lgd-ipp79Q",
+  "etag": "rwHd5e5BV6yaoWBORgIHW46EgW4",
   "id": "xBA83NxBos8",
   "snippet": {
     "publishedAt": "2020-05-30T00:08:19Z",
@@ -54462,7 +54879,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1437",
+    "viewCount": "1443",
     "likeCount": "27",
     "dislikeCount": "1",
     "favoriteCount": "0",
@@ -54956,6 +55373,106 @@
 }
 {
   "kind": "youtube#video",
+  "etag": "mOAjFRpJStUUGJZEr9jwjd-mS80",
+  "id": "xmyMG6JWR6A",
+  "snippet": {
+    "publishedAt": "2026-12-14T15:57:08Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tony\nReflection by Abouna Nadim\n\nFirst oration – Dec. 15:\n\nO Beautiful One in splendor,\nfairer than the children of this world,\nin Your inexplicable love for us, You became a man\nto show us the invisible beauty of Your Divinity\nin the splendor of Your visible body,\nwhich You have taken from the Virgin Mary.\nBy this, You have attracted us to Your Divine Love,\nYou, Beloved of the Father and Only Delight of His Heart.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto enkindle Your love in our hearts\nand enlighten our minds with the rays of Your heavenly grace,\nthat we may love You with our whole heart and mind.\nMay we love everyone in You and for You,\nYou, Who alone are worthy of the love of all hearts,\n\nAmen\n\nReflection by Abouna Nadim",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/default.jpg?v=6b2011d6",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/mqdefault.jpg?v=6b2011d6",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/hqdefault.jpg?v=6b2011d6",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/sddefault.jpg?v=6b2011d6",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/maxresdefault.jpg?v=6b2011d6",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/uhddefault.jpg?v=6b2011d6",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tony\nReflection by Abouna Nadim\n\nFirst oration – Dec. 15:\n\nO Beautiful One in splendor,\nfairer than the children of this world,\nin Your inexplicable love for us, You became a man\nto show us the invisible beauty of Your Divinity\nin the splendor of Your visible body,\nwhich You have taken from the Virgin Mary.\nBy this, You have attracted us to Your Divine Love,\nYou, Beloved of the Father and Only Delight of His Heart.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto enkindle Your love in our hearts\nand enlighten our minds with the rays of Your heavenly grace,\nthat we may love You with our whole heart and mind.\nMay we love everyone in You and for You,\nYou, Who alone are worthy of the love of all hearts,\n\nAmen\n\nReflection by Abouna Nadim"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-16T00:30:00Z",
+    "activeLiveChatId": "Cg0KC3hteU1HNkpXUjZBKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILeG15TUc2SldSNkE"
+  }
+}
+{
+  "kind": "youtube#video",
   "etag": "bBFXOby4fG6LBqCnCCFbqmo9dBg",
   "id": "xymXBQzX2DE",
   "snippet": {
@@ -55405,6 +55922,105 @@
     "actualStartTime": "2022-04-03T15:21:48Z",
     "actualEndTime": "2022-04-03T20:21:26Z",
     "scheduledStartTime": "2022-04-03T15:30:00Z"
+  }
+}
+{
+  "kind": "youtube#video",
+  "etag": "QKDcgvgO21us0Pr63OcfTPdrx1w",
+  "id": "yRpPUytzVwA",
+  "snippet": {
+    "publishedAt": "2026-12-14T16:32:49Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine.\nReflection by Subdeacon Norbert\n\nThird prayer – Dec. 17 (modern)\n\nO Admirable Leader, you have guided the people to obey \nyou, not by harshness but by the tenderness of your love. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  Mother  and  Saint  Joseph,  your \nchosen  one,  to  teach  us  perfect  obedience  to  your  holy \ncommandments  and  to  our  superiors,  not  for  fear  of \npunishment,  or  constraint,  or  external  force,  but  by  the \nassent  of  our  minds,  the  surrender  of  our  hearts,  the \nenthusiasm of our spirits, and the joy of our souls. Amen.\n\nThird oration – Dec. 17 (classic)\n\nO Admirable Leader Who gains the obedience of Your people not by the severity of Your judgment but by the sweetness of Your love and Your welcome sojourn among us.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto teach us complete obedience to Your holy commandments\nand to submit to our superiors not for fear of punishment\nbut by a willing surrender of mind and heart, with gladness of heart and spirit.\n\nAmen\n\nReflection by Subdeacon Norbert",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/default.jpg?v=6b201a33",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/mqdefault.jpg?v=6b201a33",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/hqdefault.jpg?v=6b201a33",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/sddefault.jpg?v=6b201a33",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/maxresdefault.jpg?v=6b201a33",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/uhddefault.jpg?v=6b201a33",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine.\nReflection by Subdeacon Norbert\n\nThird prayer – Dec. 17 (modern)\n\nO Admirable Leader, you have guided the people to obey \nyou, not by harshness but by the tenderness of your love. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  Mother  and  Saint  Joseph,  your \nchosen  one,  to  teach  us  perfect  obedience  to  your  holy \ncommandments  and  to  our  superiors,  not  for  fear  of \npunishment,  or  constraint,  or  external  force,  but  by  the \nassent  of  our  minds,  the  surrender  of  our  hearts,  the \nenthusiasm of our spirits, and the joy of our souls. Amen.\n\nThird oration – Dec. 17 (classic)\n\nO Admirable Leader Who gains the obedience of Your people not by the severity of Your judgment but by the sweetness of Your love and Your welcome sojourn among us.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto teach us complete obedience to Your holy commandments\nand to submit to our superiors not for fear of punishment\nbut by a willing surrender of mind and heart, with gladness of heart and spirit.\n\nAmen\n\nReflection by Subdeacon Norbert"
+    }
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-18T00:30:00Z",
+    "activeLiveChatId": "Cg0KC3lScFBVeXR6VndBKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILeVJwUFV5dHpWd0E"
   }
 }
 {
@@ -56686,6 +57302,106 @@
 }
 {
   "kind": "youtube#video",
+  "etag": "ShK-sEUM0iBAII4NrNqErNb9kes",
+  "id": "zPHnBHpJLzU",
+  "snippet": {
+    "publishedAt": "2026-12-14T16:09:09Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine\nReflection by Abouna Dominique\n\nSecond oration -- Dec 16:\n\nO Hope of the Patriarchs and longing of the Gentiles,\nin Your Nativity You have granted us hope.\nThe joy of this hope has called together the Shepherds, \nthe Magi and all believers in Your Holy Name,\nand led them to adore You with all the acclaim of their hearts. \n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto keep us, by Your grace, from attachment to earthly goods.\nTeach us not to depend only on ourselves and the weak ones of this world,\nbut to rely only on Your Fatherly direction and Your Divine Providence. \nAttract our hearts and minds to reflect on Your heavenly riches \nand to aspire and long for them above.\n\nAmen\n\nReflection by Abouna Dominique",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/default.jpg?v=6b2016f6",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/mqdefault.jpg?v=6b2016f6",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/hqdefault.jpg?v=6b2016f6",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/sddefault.jpg?v=6b2016f6",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/maxresdefault.jpg?v=6b2016f6",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/uhddefault.jpg?v=6b2016f6",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "categoryId": "29",
+    "liveBroadcastContent": "upcoming",
+    "defaultLanguage": "en",
+    "localized": {
+      "title": "The Christmas Novena",
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine\nReflection by Abouna Dominique\n\nSecond oration -- Dec 16:\n\nO Hope of the Patriarchs and longing of the Gentiles,\nin Your Nativity You have granted us hope.\nThe joy of this hope has called together the Shepherds, \nthe Magi and all believers in Your Holy Name,\nand led them to adore You with all the acclaim of their hearts. \n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto keep us, by Your grace, from attachment to earthly goods.\nTeach us not to depend only on ourselves and the weak ones of this world,\nbut to rely only on Your Fatherly direction and Your Divine Providence. \nAttract our hearts and minds to reflect on Your heavenly riches \nand to aspire and long for them above.\n\nAmen\n\nReflection by Abouna Dominique"
+    },
+    "defaultAudioLanguage": "en"
+  },
+  "contentDetails": {
+    "duration": "P0D",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular",
+    "hasCustomThumbnail": true
+  },
+  "status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false,
+    "selfDeclaredMadeForKids": false
+  },
+  "statistics": {
+    "viewCount": "0",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+  },
+  "topicDetails": {
+    "topicCategories": [
+      "https://en.wikipedia.org/wiki/Music",
+      "https://en.wikipedia.org/wiki/Religion"
+    ]
+  },
+  "recordingDetails": {},
+  "fileDetails": {
+    "fileName": "livestream.str"
+  },
+  "processingDetails": {
+    "processingStatus": "processing",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
+    "tagSuggestionsAvailability": "inProgress",
+    "editorSuggestionsAvailability": "inProgress",
+    "thumbnailsAvailability": "inProgress"
+  },
+  "liveStreamingDetails": {
+    "scheduledStartTime": "2026-12-17T00:30:00Z",
+    "activeLiveChatId": "Cg0KC3pQSG5CSHBKTHpVKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILelBIbkJIcEpMelU"
+  }
+}
+{
+  "kind": "youtube#video",
   "etag": "hRI9tx1CwJPFUBd9eWunDFZXKJc",
   "id": "zTE-pzmhjAY",
   "snippet": {
@@ -56777,7 +57493,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "nBRDgHkfsKB7-YLo4xuxBmzdq7s",
+  "etag": "3pKGB1PaWxohlepp-M18Raymq6Q",
   "id": "zaVGuuPAhwM",
   "snippet": {
     "publishedAt": "2022-06-05T17:18:08Z",
