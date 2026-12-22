@@ -52,7 +52,7 @@
 }
 {
   "kind": "youtube#playlist",
-  "etag": "kTaPPXr6QAyYgENjGQV5GVM3ArA",
+  "etag": "CZfoySWko3uYRAPB8DKvdyEquVo",
   "id": "PLbRKcJACCSws",
   "snippet": {
     "publishedAt": "2026-12-14T16:57:48.907957071Z",
@@ -61,32 +61,32 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg",
         "width": 3840,
         "height": 2160
       }
@@ -101,7 +101,7 @@
     "privacyStatus": "public"
   },
   "contentDetails": {
-    "itemCount": 6
+    "itemCount": 8
   },
   "player": {
     "embedHtml": "<iframe width=\"640\" height=\"360\" src=\"http://www.youtube.com/embed/videoseries?list=PLbRKcJACCSws\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
@@ -982,41 +982,41 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "CONUj3g6wqcAHrTXvUMMIBkZfF0",
+  "etag": "bUVE13b1tdpmf-5S8E7t9tYvkTQ",
   "id": "UExiUktjSkFDQ1N3cy4yODlGNEE0NkRGMEEzMEQy",
   "snippet": {
     "publishedAt": "2026-12-14T17:17:44Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tamara.\nReflection by Subdeacon Norbert\n\nSeventh prayer – Dec. 21: (modern)\n\nO  Lord,  you  are  one  person  who  has  two  natures,  and \nhave taught us what you have heard from the Father. We \nimplore you, through your pure nativity and through the \nintercession of your Mother and Saint Joseph, your chosen \none,  to  grant  us  a  living  faith  and  good  works  in \naccordance  with  that  faith.  Do  not  permit  us  to  lose  the \nreward of our faith because of our wrong doings, but may \nwe bear the fruits of true faith and good works. Amen.\n\nSeventh oration – Dec. 21: (classic)\n\n0 You Who are One person but also have the Nature of man\nYou Who have told us what You have heard from the Father;\n\nWe beseech You, through Your Pure Nativity and the intercession of Your Mother and Saint Joseph, Your Chosen One\nto grant us an ardent belief in Your teachings and good acts to harmonize with them.\nDo not permit us to lose the reward of our faith because of our own wrong doings.\nRather, make our lives fruitful in beliefs and good works.\n\nAmen\n\nReflection by Subdeacon Norbert",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tamara.\nReflection by Subdeacon Norbert\n\nSeventh prayer – Dec. 21: (modern)\n\nO  Lord,  you  are  one  person  who  has  two  natures,  and \nhave taught us what you have heard from the Father. We \nimplore you, through your pure nativity and through the \nintercession of your Mother and Saint Joseph, your chosen \none,  to  grant  us  a  living  faith  and  good  works  in \naccordance  with  that  faith.  Do  not  permit  us  to  lose  the \nreward of our faith because of our wrong doings, but may \nwe bear the fruits of true faith and good works. Amen.\n\nSeventh oration – Dec. 21: (classic)\n\n0 You Who are One person but also have the Nature of man\nYou Who have told us what You have heard from the Father;\n\nWe beseech You, through Your Pure Nativity and the intercession of Your Mother and Saint Joseph, Your Chosen One\nto grant us an ardent belief in Your teachings and good acts to harmonize with them.\nDo not permit us to lose the reward of our faith because of our own wrong doings.\nRather, make our lives fruitful in beliefs and good works.\n\nAmen\n\nReflection by Subdeacon Norbert\n\n\nChapters:\n00:00:00 Recording starts\n00:11:14 Glory to the Voice\n00:18:02 Oration\n00:20:53 Reflection by Subdeacon Norbert\n00:38:22 Arsal Allah\n00:47:29 Benediction",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg?v=6b2024b8",
+        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg",
         "width": 3840,
         "height": 2160
       }
@@ -1033,48 +1033,43 @@
   },
   "contentDetails": {
     "videoId": "dLfpmPBzK4I",
-    "videoPublishedAt": "2026-12-14T17:17:42Z"
+    "videoPublishedAt": "2026-12-22T13:55:53Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "90A5d8Gxin4pVhvczU-BCwTw0Jc",
-  "id": "UExiUktjSkFDQ1N3cy41NkI0NEY2RDEwNTU3Q0M2",
+  "etag": "FaykJ_N9UeNKHyPQssXbR9nfDdY",
+  "id": "UExiUktjSkFDQ1N3cy5DQUNERDQ2NkIzRUQxNTY1",
   "snippet": {
-    "publishedAt": "2026-12-14T16:58:31Z",
+    "publishedAt": "2026-12-22T13:51:56Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Mia.\nReflection by Abouna Dominique.\n\nFourth prayer -- Dec. 19: (modern)\nO Mighty One, seated in the heavenly heights,\nyou left the glory  of  your divinity and loved the lowliness \nof our human nature to become our model of humility and \nlowliness.  We  implore  you,  through  your  pure  nativity \nand  through  the  intercession  of  your  Mother  and  Saint \nJoseph, your chosen one, to give us humility of heart and \nthe  denial  of  ourselves,  that  we  may  remove  all  pride \nwhich  prevents  us  from  knowing  you.  We  would  then \nrealize the weakness of our condition and glorify you, for \nyou  alone  are  holy  and  great  is  your  name.  To  you  be \nglory, power, and strength. Amen.\n\nFourth prayer -- Dec. 19: (classic)\n\nO Most High, by nature supreme and outranking all men and all things,\nWho has left the magnificence of Your Divinity\nand loved the lowliness of our humanity to become for us a\nmodel in humility and lowliness;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us humility of heart and an accurate estimation of ourselves.\nHelp us to conquer every show of false pride, which would have us choose\nour own whims rather than Your Will.\nMay we realize that, compared to You, we are little indeed.\nGlory be to You, for You alone are holy and great is Your Name.\nTo You be Glory, Magnificence and Power!\n\nAmen\n\nReflection by Abouna Dominique.",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by George.\nReflection by Bishop Gregory.\n\nNinth prayer -- Dec. 23: (modern)\n\nO  Lord,  though  you  are  rich  by  nature,  you  loved  the \npoverty  of  our  humanity  when  you  became  man  like  us. \nThough you were the descendant of kings and the heir of \nDavid, the venerable, you were satisfied with a grotto and \na  humble  manger.    We  implore  you,  through  your  pure \nnativity and through the intercession of your mother and \nSaint  Joseph,  your  chosen  one,  to  give  us  a  love  of \nvoluntary  poverty,  that  we  may  be  satisfied  only  with \nwhat  is  necessary  for  our  existence,  avoiding  waste  and \nthe love of an easy life, all the days of our lives. Amen.\n\n\n\nNinth Oration -- Dec. 23: (classic)\n\n0 God, Who in Your very nature contain all the riches of heaven and earth,\nYou loved the poverty of humanity by choosing to become one of us,\nYou are the descendant of Kings and the Heir of David the Venerable.\nYou were satisfied to be born a stable and a humble manger.\n \nWe beseech You, through Your Pure Nativity \nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us an appreciation of voluntary poverty.\nMay we be satisfied with only that which is necessary for the maintenance of our lives.\nTeach us to flee from excessive luxury and the love of abundance all the days of our lives.\n\nAmen\n\nReflection by Bishop Gregory.",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/default.jpg?v=6b202037",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/default.jpg?v=6b2a7f96",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/mqdefault.jpg?v=6b202037",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/mqdefault.jpg?v=6b2a7f96",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/hqdefault.jpg?v=6b202037",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/hqdefault.jpg?v=6b2a7f96",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/sddefault.jpg?v=6b202037",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/sddefault.jpg?v=6b2a7f96",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/maxresdefault.jpg?v=6b202037",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/maxresdefault.jpg?v=6b2a7f96",
         "width": 1280,
         "height": 720
-      },
-      "uhd": {
-        "url": "https://i.ytimg.com/vi/miLoBXuouPI/uhddefault.jpg?v=6b202037",
-        "width": 3840,
-        "height": 2160
       }
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
@@ -1082,53 +1077,53 @@
     "position": 1,
     "resourceId": {
       "kind": "youtube#video",
-      "videoId": "miLoBXuouPI"
+      "videoId": "tdAKQC8KGkE"
     },
     "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
   },
   "contentDetails": {
-    "videoId": "miLoBXuouPI",
-    "videoPublishedAt": "2026-12-14T16:58:29Z"
+    "videoId": "tdAKQC8KGkE",
+    "videoPublishedAt": "2026-12-22T13:48:06Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "7P1mFXg6YhKioJih8A8wwlbc3Aw",
-  "id": "UExiUktjSkFDQ1N3cy4xMkVGQjNCMUM1N0RFNEUx",
+  "etag": "w8p47U9KrNJEARb4rpLi3SZYFEw",
+  "id": "UExiUktjSkFDQ1N3cy41NkI0NEY2RDEwNTU3Q0M2",
   "snippet": {
-    "publishedAt": "2026-12-14T17:33:41Z",
+    "publishedAt": "2026-12-14T16:58:31Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jason.\nReflection by Abouna Nadim\n\nFourth prayer -- Dec. 18: (modern)\n\nO  Lord,  Wine  of  the  Virgins  and  Lily  of  Purity,  through \nyour body all bodies are purified and all souls are clothed \nin chastity. By dwelling in the womb of your mother, you \nhave  made  her  the  most  pure  and  glorious  of  all  virgins. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  mother  and  Saint  Joseph,  your \nchosen one, to make our souls and bodies chaste and our \nthoughts and actions pure, that we may serve you all the \ndays of our lives. Amen.  \n\n\n\nFourth oration -- Dec. 18: (classic)\n\n0 Wine of Virgins and Lily of Purity,\nWho by a touch of Your hand heals the body and cleanses the soul;\nWho by dwelling in the womb of Your Mother has made her the purest of the pure and most admirable among virgins;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us to be pure in soul and body and clean in act clean and thought,\nthat we may serve You with a clean heart and pure body all the days of our lives.\n\nAmen\n\nReflection by Abouna Nadim",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Mia.\nReflection by Abouna Dominique.\n\nFourth prayer -- Dec. 19: (modern)\nO Mighty One, seated in the heavenly heights,\nyou left the glory  of  your divinity and loved the lowliness \nof our human nature to become our model of humility and \nlowliness.  We  implore  you,  through  your  pure  nativity \nand  through  the  intercession  of  your  Mother  and  Saint \nJoseph, your chosen one, to give us humility of heart and \nthe  denial  of  ourselves,  that  we  may  remove  all  pride \nwhich  prevents  us  from  knowing  you.  We  would  then \nrealize the weakness of our condition and glorify you, for \nyou  alone  are  holy  and  great  is  your  name.  To  you  be \nglory, power, and strength. Amen.\n\nFourth prayer -- Dec. 19: (classic)\n\nO Most High, by nature supreme and outranking all men and all things,\nWho has left the magnificence of Your Divinity\nand loved the lowliness of our humanity to become for us a\nmodel in humility and lowliness;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us humility of heart and an accurate estimation of ourselves.\nHelp us to conquer every show of false pride, which would have us choose\nour own whims rather than Your Will.\nMay we realize that, compared to You, we are little indeed.\nGlory be to You, for You alone are holy and great is Your Name.\nTo You be Glory, Magnificence and Power!\n\nAmen\n\nReflection by Abouna Dominique.\n\nChapters:\n00:00:00 Recording starts\n00:09:53 Glory to the Voice\n00:15:28 Oration\n00:18:33 Reflection by Abouna Dominique\n00:35:30 Arsal Allah\n00:44:11 Benediction",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/default.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/mqdefault.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/hqdefault.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/sddefault.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/maxresdefault.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/uhddefault.jpg?v=6b201dfe",
+        "url": "https://i.ytimg.com/vi/miLoBXuouPI/uhddefault.jpg",
         "width": 3840,
         "height": 2160
       }
@@ -1138,53 +1133,53 @@
     "position": 2,
     "resourceId": {
       "kind": "youtube#video",
-      "videoId": "jnBAmFso5iw"
+      "videoId": "miLoBXuouPI"
     },
     "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
   },
   "contentDetails": {
-    "videoId": "jnBAmFso5iw",
-    "videoPublishedAt": "2026-12-14T16:49:01Z"
+    "videoId": "miLoBXuouPI",
+    "videoPublishedAt": "2026-12-20T13:43:51Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "DAtdp1Z0iMWJ_aKvM3lG73MMJTI",
-  "id": "UExiUktjSkFDQ1N3cy4wOTA3OTZBNzVEMTUzOTMy",
+  "etag": "3SFvTidO-hmk22PDVQwPlVD069I",
+  "id": "UExiUktjSkFDQ1N3cy4xMkVGQjNCMUM1N0RFNEUx",
   "snippet": {
-    "publishedAt": "2026-12-14T17:33:19Z",
+    "publishedAt": "2026-12-14T17:33:41Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine.\nReflection by Subdeacon Norbert\n\nThird prayer – Dec. 17 (modern)\n\nO Admirable Leader, you have guided the people to obey \nyou, not by harshness but by the tenderness of your love. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  Mother  and  Saint  Joseph,  your \nchosen  one,  to  teach  us  perfect  obedience  to  your  holy \ncommandments  and  to  our  superiors,  not  for  fear  of \npunishment,  or  constraint,  or  external  force,  but  by  the \nassent  of  our  minds,  the  surrender  of  our  hearts,  the \nenthusiasm of our spirits, and the joy of our souls. Amen.\n\nThird oration – Dec. 17 (classic)\n\nO Admirable Leader Who gains the obedience of Your people not by the severity of Your judgment but by the sweetness of Your love and Your welcome sojourn among us.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto teach us complete obedience to Your holy commandments\nand to submit to our superiors not for fear of punishment\nbut by a willing surrender of mind and heart, with gladness of heart and spirit.\n\nAmen\n\nReflection by Subdeacon Norbert",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jason.\nReflection by Abouna Nadim\n\nFourth prayer -- Dec. 18: (modern)\n\nO  Lord,  Wine  of  the  Virgins  and  Lily  of  Purity,  through \nyour body all bodies are purified and all souls are clothed \nin chastity. By dwelling in the womb of your mother, you \nhave  made  her  the  most  pure  and  glorious  of  all  virgins. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  mother  and  Saint  Joseph,  your \nchosen one, to make our souls and bodies chaste and our \nthoughts and actions pure, that we may serve you all the \ndays of our lives. Amen.  \n\n\n\nFourth oration -- Dec. 18: (classic)\n\n0 Wine of Virgins and Lily of Purity,\nWho by a touch of Your hand heals the body and cleanses the soul;\nWho by dwelling in the womb of Your Mother has made her the purest of the pure and most admirable among virgins;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us to be pure in soul and body and clean in act clean and thought,\nthat we may serve You with a clean heart and pure body all the days of our lives.\n\nAmen\n\nReflection by Abouna Nadim\n\n\n\nChapters:\n00:00:00 Recording starts\n00:07:22 Glory to the Voice\n00:13:09 Oration\n00:16:00 Reflection by Abouna Nadim\n00:34:13 Arsal Allah\n00:43:02 Benediction",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/default.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/mqdefault.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/hqdefault.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/sddefault.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/maxresdefault.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/uhddefault.jpg?v=6b201a33",
+        "url": "https://i.ytimg.com/vi/jnBAmFso5iw/uhddefault.jpg",
         "width": 3840,
         "height": 2160
       }
@@ -1194,53 +1189,53 @@
     "position": 3,
     "resourceId": {
       "kind": "youtube#video",
-      "videoId": "yRpPUytzVwA"
+      "videoId": "jnBAmFso5iw"
     },
     "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
   },
   "contentDetails": {
-    "videoId": "yRpPUytzVwA",
-    "videoPublishedAt": "2026-12-14T16:32:49Z"
+    "videoId": "jnBAmFso5iw",
+    "videoPublishedAt": "2026-12-19T13:52:00Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "PSa7Q-tBvlFJNAmNWpUBUu17LVQ",
-  "id": "UExiUktjSkFDQ1N3cy41MjE1MkI0OTQ2QzJGNzNG",
+  "etag": "yNdSbuNX1B-YUefHkS1OU1HHX2U",
+  "id": "UExiUktjSkFDQ1N3cy41MzJCQjBCNDIyRkJDN0VD",
   "snippet": {
-    "publishedAt": "2026-12-14T17:32:57Z",
+    "publishedAt": "2026-12-22T13:51:17Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine\nReflection by Abouna Dominique\n\nSecond oration -- Dec 16:\n\nO Hope of the Patriarchs and longing of the Gentiles,\nin Your Nativity You have granted us hope.\nThe joy of this hope has called together the Shepherds, \nthe Magi and all believers in Your Holy Name,\nand led them to adore You with all the acclaim of their hearts. \n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto keep us, by Your grace, from attachment to earthly goods.\nTeach us not to depend only on ourselves and the weak ones of this world,\nbut to rely only on Your Fatherly direction and Your Divine Providence. \nAttract our hearts and minds to reflect on Your heavenly riches \nand to aspire and long for them above.\n\nAmen\n\nReflection by Abouna Dominique",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/default.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/default.jpg?v=6b268aaa",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/mqdefault.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/mqdefault.jpg?v=6b268aaa",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/hqdefault.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/hqdefault.jpg?v=6b268aaa",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/sddefault.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/sddefault.jpg?v=6b268aaa",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/maxresdefault.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/maxresdefault.jpg?v=6b268aaa",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/uhddefault.jpg?v=6b2016f6",
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/uhddefault.jpg?v=6b268aaa",
         "width": 3840,
         "height": 2160
       }
@@ -1250,53 +1245,53 @@
     "position": 4,
     "resourceId": {
       "kind": "youtube#video",
-      "videoId": "zPHnBHpJLzU"
+      "videoId": "DowflQn5Kts"
     },
     "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
   },
   "contentDetails": {
-    "videoId": "zPHnBHpJLzU",
-    "videoPublishedAt": "2026-12-14T16:09:09Z"
+    "videoId": "DowflQn5Kts",
+    "videoPublishedAt": "2026-12-19T13:46:16Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "uJLNYz0y4D2bnX6HCXQTS6nXJBo",
-  "id": "UExiUktjSkFDQ1N3cy4wMTcyMDhGQUE4NTIzM0Y5",
+  "etag": "nM_pMZlQRdPHtLHBdWSgubqcpvI",
+  "id": "UExiUktjSkFDQ1N3cy4wOTA3OTZBNzVEMTUzOTMy",
   "snippet": {
-    "publishedAt": "2026-12-14T17:30:49Z",
+    "publishedAt": "2026-12-14T17:33:19Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tony\nReflection by Abouna Nadim\n\nFirst oration – Dec. 15:\n\nO Beautiful One in splendor,\nfairer than the children of this world,\nin Your inexplicable love for us, You became a man\nto show us the invisible beauty of Your Divinity\nin the splendor of Your visible body,\nwhich You have taken from the Virgin Mary.\nBy this, You have attracted us to Your Divine Love,\nYou, Beloved of the Father and Only Delight of His Heart.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto enkindle Your love in our hearts\nand enlighten our minds with the rays of Your heavenly grace,\nthat we may love You with our whole heart and mind.\nMay we love everyone in You and for You,\nYou, Who alone are worthy of the love of all hearts,\n\nAmen\n\nReflection by Abouna Nadim",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine.\nReflection by Subdeacon Norbert\n\nThird prayer – Dec. 17 (modern)\n\nO Admirable Leader, you have guided the people to obey \nyou, not by harshness but by the tenderness of your love. \nWe implore you, through your pure nativity and through \nthe  intercession  of  your  Mother  and  Saint  Joseph,  your \nchosen  one,  to  teach  us  perfect  obedience  to  your  holy \ncommandments  and  to  our  superiors,  not  for  fear  of \npunishment,  or  constraint,  or  external  force,  but  by  the \nassent  of  our  minds,  the  surrender  of  our  hearts,  the \nenthusiasm of our spirits, and the joy of our souls. Amen.\n\nThird oration – Dec. 17 (classic)\n\nO Admirable Leader Who gains the obedience of Your people not by the severity of Your judgment but by the sweetness of Your love and Your welcome sojourn among us.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto teach us complete obedience to Your holy commandments\nand to submit to our superiors not for fear of punishment\nbut by a willing surrender of mind and heart, with gladness of heart and spirit.\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:13:13 Glory to the Voice\n00:19:00 Oration\n00:22:23 Reflection by Subdeacon Norbert\n00:37:44 Arsal Allah\n00:47:00 Benediction",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/default.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/mqdefault.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/hqdefault.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/sddefault.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/maxresdefault.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/maxresdefault.jpg",
         "width": 1280,
         "height": 720
       },
       "uhd": {
-        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/uhddefault.jpg?v=6b2011d6",
+        "url": "https://i.ytimg.com/vi/yRpPUytzVwA/uhddefault.jpg",
         "width": 3840,
         "height": 2160
       }
@@ -1306,6 +1301,118 @@
     "position": 5,
     "resourceId": {
       "kind": "youtube#video",
+      "videoId": "yRpPUytzVwA"
+    },
+    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
+  },
+  "contentDetails": {
+    "videoId": "yRpPUytzVwA",
+    "videoPublishedAt": "2026-12-18T14:02:00Z"
+  }
+}
+{
+  "kind": "youtube#playlistItem",
+  "etag": "QbTOcZpOzk0bbhyi_7jW8HVW_NI",
+  "id": "UExiUktjSkFDQ1N3cy41MjE1MkI0OTQ2QzJGNzNG",
+  "snippet": {
+    "publishedAt": "2026-12-14T17:32:57Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Jasmine\nReflection by Abouna Dominique\n\nSecond oration -- Dec 16:\n\nO Hope of the Patriarchs and longing of the Gentiles,\nin Your Nativity You have granted us hope.\nThe joy of this hope has called together the Shepherds, \nthe Magi and all believers in Your Holy Name,\nand led them to adore You with all the acclaim of their hearts. \n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto keep us, by Your grace, from attachment to earthly goods.\nTeach us not to depend only on ourselves and the weak ones of this world,\nbut to rely only on Your Fatherly direction and Your Divine Providence. \nAttract our hearts and minds to reflect on Your heavenly riches \nand to aspire and long for them above.\n\nAmen\n\nChapters:\n00:00:00 Recording starts\n00:08:54 Glory to the Voice\n00:14:25 Oration\n00:18:46 Reflection by Abouna Dominique\n00:38:57 Arsal Allah\n00:47:53 Benediction",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/zPHnBHpJLzU/uhddefault.jpg",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "playlistId": "PLbRKcJACCSws",
+    "position": 6,
+    "resourceId": {
+      "kind": "youtube#video",
+      "videoId": "zPHnBHpJLzU"
+    },
+    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
+  },
+  "contentDetails": {
+    "videoId": "zPHnBHpJLzU",
+    "videoPublishedAt": "2026-12-17T17:15:11Z"
+  }
+}
+{
+  "kind": "youtube#playlistItem",
+  "etag": "JysBWpz9fdVhNW3UdepugIuRz20",
+  "id": "UExiUktjSkFDQ1N3cy4wMTcyMDhGQUE4NTIzM0Y5",
+  "snippet": {
+    "publishedAt": "2026-12-14T17:30:49Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Tony\nReflection by Abouna Nadim\n\nFirst oration – Dec. 15:\n\nO Beautiful One in splendor,\nfairer than the children of this world,\nin Your inexplicable love for us, You became a man\nto show us the invisible beauty of Your Divinity\nin the splendor of Your visible body,\nwhich You have taken from the Virgin Mary.\nBy this, You have attracted us to Your Divine Love,\nYou, Beloved of the Father and Only Delight of His Heart.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Virgin Mother and Saint Joseph, Your Chosen One,\nto enkindle Your love in our hearts\nand enlighten our minds with the rays of Your heavenly grace,\nthat we may love You with our whole heart and mind.\nMay we love everyone in You and for You,\nYou, Who alone are worthy of the love of all hearts,\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:18:52 Glory to the Voice\n00:24:28 Oration\n00:27:34 Reflection by Abouna Nadim\n00:43:21 Arsal Allah\n00:52:12 Benediction",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/xmyMG6JWR6A/uhddefault.jpg",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "playlistId": "PLbRKcJACCSws",
+    "position": 7,
+    "resourceId": {
+      "kind": "youtube#video",
       "videoId": "xmyMG6JWR6A"
     },
     "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
@@ -1313,12 +1420,12 @@
   },
   "contentDetails": {
     "videoId": "xmyMG6JWR6A",
-    "videoPublishedAt": "2026-12-14T15:57:08Z"
+    "videoPublishedAt": "2026-12-16T14:59:52Z"
   }
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "RhJspfYCxK2lbBoYCtgvypnPiT0",
+  "etag": "-ugVD4i5Uy_XwZSh8c4bxmtyX5Q",
   "id": "UEx2Tkg4eVRPMUFIZmNYRzBTT1BZSWdOT2hVdmR4TnZVUC45NDk1REZENzhEMzU5MDQz",
   "snippet": {
     "publishedAt": "2026-03-31T15:16:00Z",
@@ -1777,7 +1884,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "h0YAUQLF-6XcEAq4TwFbuLelXZc",
+  "etag": "-Mgln2ebkx-ZTHWBtLrSz76fasw",
   "id": "UEx2Tkg4eVRPMUFIY2oyRlVvbGVWRlFDVUJ0cjhGbE10Zi5GNjNDRDREMDQxOThCMDQ2",
   "snippet": {
     "publishedAt": "2026-03-31T14:33:27Z",
@@ -2389,7 +2496,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "vKLTzQBLx5G3EE2azXsgt7vpiPE",
+  "etag": "2nSFmQ7ye15wteVDuXLqjj9Qc2w",
   "id": "UEx2Tkg4eVRPMUFIZEIzd2dRenhYZXZCb001TnVQN3M3bC4wOTA3OTZBNzVEMTUzOTMy",
   "snippet": {
     "publishedAt": "2026-03-31T14:27:48Z",
@@ -2797,7 +2904,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "6VQ_zi_O3cHWfUG2IKNz7nIlPEY",
+  "etag": "IvYwSe129Pv9yD4tch0unbXgHOw",
   "id": "UEx2Tkg4eVRPMUFIYzdlbzVPeFJQUkxjT29VTVpHZGVzNC5DQUNERDQ2NkIzRUQxNTY1",
   "snippet": {
     "publishedAt": "2026-03-31T14:22:50Z",
@@ -2848,7 +2955,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "RLVxJTbX-X3Pb3eC4QDGLjSHgmc",
+  "etag": "nUOB2bldu_t_HGzzCiTnvqnw-Jg",
   "id": "UEx2Tkg4eVRPMUFIYzdlbzVPeFJQUkxjT29VTVpHZGVzNC41MzJCQjBCNDIyRkJDN0VD",
   "snippet": {
     "publishedAt": "2026-03-31T14:22:33Z",
@@ -3205,7 +3312,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "raO4Y9dtMeKaSDyymIvrOYEDyKQ",
+  "etag": "Tgy_6L46We9W9niGWvE0J6Tzly8",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy4wMTcyMDhGQUE4NTIzM0Y5",
   "snippet": {
     "publishedAt": "2026-02-26T15:42:41Z",
@@ -3256,7 +3363,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "gLjzF-8BtXg5QOT_R29eimZSLfA",
+  "etag": "BgMs1Kf8hpUiLg9Y2xBN-O3Autk",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy41MjE1MkI0OTQ2QzJGNzNG",
   "snippet": {
     "publishedAt": "2026-02-26T15:52:38Z",
@@ -3307,7 +3414,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "_8MJYLh_uEqPGaLnCBD5y4FMIb0",
+  "etag": "aB5YScaz-T_zKTXknaBjqXroC7U",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy4yODlGNEE0NkRGMEEzMEQy",
   "snippet": {
     "publishedAt": "2026-02-26T15:40:07Z",
@@ -3358,7 +3465,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "7GQDUuDYkTBMv_FGKAEyt8qwT44",
+  "etag": "P_VGSJVyZpHfdbjPHXtY7kEbPWo",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy41NkI0NEY2RDEwNTU3Q0M2",
   "snippet": {
     "publishedAt": "2026-02-26T15:36:02Z",
@@ -3409,7 +3516,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "L7Gwt8OqvxQ_kYBrjofjz7BRjko",
+  "etag": "Q33ntpPycRAk3txS7nPvyRVCB6c",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy4wOTA3OTZBNzVEMTUzOTMy",
   "snippet": {
     "publishedAt": "2026-02-26T15:53:17Z",
@@ -3460,7 +3567,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "SAaCxgpK9wZsKKse28wfjB8F1Nk",
+  "etag": "zWlajPb9Yx4i-6DGjbdyallNNiU",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy4xMkVGQjNCMUM1N0RFNEUx",
   "snippet": {
     "publishedAt": "2026-02-26T15:53:40Z",
@@ -3511,7 +3618,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "7ZdhUcaWjXFzlCdUfhvsJ2VjyQ4",
+  "etag": "5NCrxLsHbdQszac_AH0loXInls0",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy41MzJCQjBCNDIyRkJDN0VD",
   "snippet": {
     "publishedAt": "2026-02-26T15:53:52Z",
@@ -3562,7 +3669,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "lZDcbyQsr0fid1H76bSgcsuRq10",
+  "etag": "bVRfoWA6s64r7aWnShKbc1PW8wI",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy5DQUNERDQ2NkIzRUQxNTY1",
   "snippet": {
     "publishedAt": "2026-02-26T15:54:16Z",
@@ -3613,7 +3720,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "Z9vWojiZc32a3SjHThxgOtC30Tw",
+  "etag": "woHtlhTyM7nvKWc6E8_nAI16TPU",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy45NDk1REZENzhEMzU5MDQz",
   "snippet": {
     "publishedAt": "2026-02-26T15:54:29Z",
@@ -3664,7 +3771,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "MFZDT4enCmGUA7rWHJ5iYjQaprw",
+  "etag": "JT0Y-sUbfU6aaGxIm-0h01o9-WQ",
   "id": "UEx2Tkg4eVRPMUFIZWs4Qmg4ZW9JNnZXOXNNRlNoenBONy5GNjNDRDREMDQxOThCMDQ2",
   "snippet": {
     "publishedAt": "2026-02-26T15:54:45Z",
@@ -3715,7 +3822,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "3zB33ddjK7q45opGMCV9uoAridA",
+  "etag": "gu0WQgPKticrZWOtRBLPkreOBb4",
   "id": "UEx2Tkg4eVRPMUFIZGNXMm9yeHk5T0U4MDJLSUtPak05cy41MjE1MkI0OTQ2QzJGNzNG",
   "snippet": {
     "publishedAt": "2026-03-31T15:20:03Z",
@@ -3909,7 +4016,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "nQeDy3gF5kNKn6L-1y84wve0s6U",
+  "etag": "9Ri419zx7oas8XLfqlircUhLr8w",
   "id": "UEx2Tkg4eVRPMUFIZm5Wc0hIalB3TnIzNTRxVkhNNEh3cS4wOTA3OTZBNzVEMTUzOTMy",
   "snippet": {
     "publishedAt": "2026-11-01T15:43:48Z",
@@ -4011,7 +4118,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "fUsV9Nb6dtum459yWr8CEJGirRg",
+  "etag": "ziCm7fq047iiCuNRQNc-Z11PDRk",
   "id": "UEx2Tkg4eVRPMUFIZm5Wc0hIalB3TnIzNTRxVkhNNEh3cS4wMTcyMDhGQUE4NTIzM0Y5",
   "snippet": {
     "publishedAt": "2026-03-30T01:27:57Z",
