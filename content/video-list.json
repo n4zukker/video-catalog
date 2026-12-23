@@ -2242,7 +2242,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "9vxo5VQq7JDuOPq90UyC0YgWJKI",
+  "etag": "Z4A-KinyZq9EnLeGXCVgczhAFRY",
   "id": "1zO3mN2tft0",
   "snippet": {
     "publishedAt": "2023-05-19T12:48:34Z",
@@ -6866,7 +6866,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "c0-CtDZKfNX3AbOA4uKcfYNV4yc",
+  "etag": "lCAMneWBG_2FCA5tmTiXyt4e5F8",
   "id": "6e4EbvitC-M",
   "snippet": {
     "publishedAt": "2026-12-14T06:33:56Z",
@@ -6929,7 +6929,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "150",
+    "viewCount": "151",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -8077,7 +8077,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "WZ0SogzfCiPYGwHbZNUTn3OWmG0",
+  "etag": "aSXEhpXsUBf7_1t2ywnhodltFdk",
   "id": "7T6q3EP762U",
   "snippet": {
     "publishedAt": "2021-05-09T21:53:45Z",
@@ -8711,7 +8711,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "G8Jw20OipOo8j5SqXPxUFc9KFJc",
+  "etag": "rYcHwrHIXlskvDWDjCZtyTgqeE4",
   "id": "81_381MqCmw",
   "snippet": {
     "publishedAt": "2020-11-08T15:06:25Z",
@@ -8720,27 +8720,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CPCgqtkG&rs=AOn4CLDMI6_9BLUZEX4ry5gr5TG0cqtk1A",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/default.jpg?sqp=CKCCr9kG&rs=AOn4CLCyPx5ersdYQ5x6OFn7I9uYp0CzjA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLAy26O4jf1WNxkZljy7iDaucFGdcA",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/mqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLAJmND0EkpOTvTRyWPsSN9ZAeyBhA",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLD4Aiw7BTcZAwsTNxRilr1viWLhbw",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/hqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLC3NWtNrHOCZlBCAtT2Kw1xwJ5S-g",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLCk1jBTGcCvAoIOtI2fNKvTvVvxQA",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/sddefault.jpg?sqp=CKCCr9kG&rs=AOn4CLDHckqaCLJAaOqON-JDOSSlo8Zcxw",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBkQVh0rJpTKpHS75RW1HnmRXG9hA",
+        "url": "https://i9.ytimg.com/vi/81_381MqCmw/maxresdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLBxdrAYGruTj614w-SDrVDgEgYeRg",
         "width": 1280,
         "height": 720
       }
@@ -10953,7 +10953,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Ur3Zo_hs6NIw-qhcEPKKUwmXDA0",
+  "etag": "heYNarqxPGVNsAR38tz0jOvy4HM",
   "id": "AsNLzlNX5zE",
   "snippet": {
     "publishedAt": "2026-07-26T16:57:39Z",
@@ -10962,27 +10962,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CPCgqtkG&rs=AOn4CLB3klt5cVSlOCySrfPKlQdC64GBgA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/default.jpg?sqp=CKCCr9kG&rs=AOn4CLB9nW0Knz8H89ompf6Wf9S7EnClZg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBESEWz4I6CspfwfWzpvP4QMk3oog",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/mqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLAfht2tzg-lcFtKdDCgTWMQm0UQLQ",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBxbQJRakil30FwPTfkWeW6SeOKUA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/hqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLC8dpCeEjoghQ9KUmTKccaXOW5yxg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLC7zPbcyW8unMdM7AlKEN3EbdQJwA",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/sddefault.jpg?sqp=CKCCr9kG&rs=AOn4CLAdQ-lRwpr2LrYXOGSHnAAC3IwU1g",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLDT0lGWFzNdSOqhgRsPIe-3-1DD3Q",
+        "url": "https://i9.ytimg.com/vi/AsNLzlNX5zE/maxresdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLAN2-UUgQRG2kjaDfUIhiO7tF0LBA",
         "width": 1280,
         "height": 720
       }
@@ -11583,7 +11583,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "1KZdQtedyayzbBTIzQOJVJNZVWk",
+  "etag": "wyozH9PspVwJduWgGFl0gxB8xg8",
   "id": "BcqGgJN1DEU",
   "snippet": {
     "publishedAt": "2026-12-09T14:22:52Z",
@@ -11646,7 +11646,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "195",
+    "viewCount": "196",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -11661,35 +11661,15 @@
   "recordingDetails": {},
   "fileDetails": {
     "fileName": "livestream.str",
-    "fileSize": "581951014",
-    "fileType": "video",
-    "container": "webm",
-    "videoStreams": [
-      {
-        "widthPixels": 1920,
-        "heightPixels": 1080,
-        "frameRateFps": 30,
-        "aspectRatio": 1.7777777777777777,
-        "codec": "vp9",
-        "bitrateBps": "3190590"
-      }
-    ],
-    "audioStreams": [
-      {
-        "channelCount": 2,
-        "codec": "aac",
-        "bitrateBps": "127917"
-      }
-    ],
-    "bitrateBps": "3318507"
+    "fileSize": "581951014"
   },
   "processingDetails": {
     "processingStatus": "succeeded",
-    "fileDetailsAvailability": "available",
-    "processingIssuesAvailability": "available",
+    "fileDetailsAvailability": "inProgress",
+    "processingIssuesAvailability": "inProgress",
     "tagSuggestionsAvailability": "inProgress",
     "editorSuggestionsAvailability": "inProgress",
-    "thumbnailsAvailability": "available"
+    "thumbnailsAvailability": "inProgress"
   },
   "liveStreamingDetails": {
     "actualStartTime": "2026-12-09T00:26:48Z",
@@ -13500,13 +13480,13 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "Zuko8ZLcOs5zahuZjCAgo8rAMGE",
+  "etag": "He9V57BM10rOTYNitEroGZMX64Y",
   "id": "DowflQn5Kts",
   "snippet": {
     "publishedAt": "2026-12-19T13:46:16Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:03:21 Glory to the Voice\n00:09:09 Oration\n00:11:45 Reflection by Abouna Nadim\n00:30:53 Arsal Allah\n00:40:04 Benediction",
     "thumbnails": {
       "default": {
         "url": "https://i.ytimg.com/vi/DowflQn5Kts/default.jpg?v=6b268aaa",
@@ -13541,15 +13521,16 @@
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "categoryId": "29",
-    "liveBroadcastContent": "upcoming",
+    "liveBroadcastContent": "none",
     "defaultLanguage": "en",
     "localized": {
       "title": "The Christmas Novena",
-      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen"
-    }
+      "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:03:21 Glory to the Voice\n00:09:09 Oration\n00:11:45 Reflection by Abouna Nadim\n00:30:53 Arsal Allah\n00:40:04 Benediction"
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
-    "duration": "P0D",
+    "duration": "PT49M51S",
     "dimension": "2d",
     "definition": "sd",
     "caption": "false",
@@ -13568,8 +13549,8 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "0",
-    "likeCount": "0",
+    "viewCount": "51",
+    "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -13593,8 +13574,9 @@
     "thumbnailsAvailability": "inProgress"
   },
   "liveStreamingDetails": {
-    "scheduledStartTime": "2026-12-23T00:30:00Z",
-    "activeLiveChatId": "Cg0KC0Rvd2ZsUW41S3RzKicKGFVDSFlYZjlWWks1MWJOT3otekpYOVQ2URILRG93ZmxRbjVLdHM"
+    "actualStartTime": "2026-12-23T00:31:28Z",
+    "actualEndTime": "2026-12-23T01:21:20Z",
+    "scheduledStartTime": "2026-12-23T00:30:00Z"
   }
 }
 {
@@ -16207,7 +16189,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "bY0Jy07OTfyrDQFoJiv-Qt4Xq5I",
+  "etag": "bflDFwkE6DAIpVmU2na8cBSjjWo",
   "id": "GcYSiw5S4MA",
   "snippet": {
     "publishedAt": "2020-04-23T11:11:29Z",
@@ -16216,27 +16198,27 @@
     "description": "Text: http://ololc.org/doc/sunday.pdf\n\n\nBulletin: http://ololc.org/doc/200419-bulletin.pdf",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CPCgqtkG&rs=AOn4CLAjqoP1hS7iVzRCBE-MFH0jAlCegQ",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/default.jpg?sqp=CKCCr9kG&rs=AOn4CLB5PaWNhX4QEPdOoCG4_JZMjWbwHQ",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBYFar-hSJwq0inY7RxcaKEWH8Pxw",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/mqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLAfR8SB0X0P49EcEdkzGo7frJn1QQ",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLCNl4pAEOVTMIH0rIYSWZ1KWYIbmQ",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/hqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLBlSbH4HfiXSpT2TV1cIUm9YAsisw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLAcYb7UN8Q32-yB9NdcPI81AyfG4g",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/sddefault.jpg?sqp=CKCCr9kG&rs=AOn4CLB7M4AAme7cfxJIjNPcySgxaMyTtw",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLD61lCSMLXlzCcWhJDyXFXDji32rg",
+        "url": "https://i9.ytimg.com/vi/GcYSiw5S4MA/maxresdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCPmwJI4L4dQHUg4GA7MBgkCUEj7A",
         "width": 1280,
         "height": 720
       }
@@ -22564,7 +22546,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "v2telwaLVVHUl8dlI_AsKczPvL8",
+  "etag": "YEXwebftSLzGBJLsU118hqsk77s",
   "id": "NXcE7yDfEGs",
   "snippet": {
     "publishedAt": "2026-12-21T06:38:56Z",
@@ -22628,7 +22610,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "84",
+    "viewCount": "88",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -28476,7 +28458,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "JVxZwg7F60LEOXvtG3lVVjoDBCs",
+  "etag": "FvvavvKsvtGCiNBVxH5VEIs4x_w",
   "id": "ULvr-HYGvn4",
   "snippet": {
     "publishedAt": "2026-08-31T04:56:38Z",
@@ -28517,10 +28499,11 @@
     "localized": {
       "title": "Fifteenth Sunday of Pentecost",
       "description": "August 30, 2026: 15th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 425 -- Sunday A (Glorious Pentecost)\nPage 748 -- Creed\nPage 754 -- Anaphora of the Twelve Apostles\n\nBishop Gregory was the celebrant and gave the homily.\n\nChapters:\n00:00:00 Recording starts\n00:00:19 Lighting of the church\n00:06:53 Opening hymn\n00:16:30 Readings\n00:28:14 Homily\n00:38:06 Creed\n00:44:30 Anaphora of the Twelve Apostles\n01:00:20 Communion\n01:12:14 Announcements"
-    }
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
-    "duration": "PT1H24M20S",
+    "duration": "PT1H24M21S",
     "dimension": "2d",
     "definition": "hd",
     "caption": "false",
@@ -29200,7 +29183,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "LLKHL9zEUJbv_4yJoyEddAzs2WU",
+  "etag": "BRxas0pskmamEgW-1rx5mUdzNgc",
   "id": "V4FNl8uD1Xc",
   "snippet": {
     "publishedAt": "2026-11-20T15:04:10Z",
@@ -32191,7 +32174,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "wpBGTyYmGB1izqZ6QE09uXcblUs",
+  "etag": "xZkEETVWvybmk1XLa6JJMWoxvQc",
   "id": "ZVvuUlbOcQo",
   "snippet": {
     "publishedAt": "2020-09-28T18:38:08Z",
@@ -32200,27 +32183,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CPCgqtkG&rs=AOn4CLBBfOqCDkBz7UGLkvcuT4p6ps4_hQ",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/default.jpg?sqp=CKCCr9kG&rs=AOn4CLB8fZ9t2Cs3E-53l7g-ciah6Q2ZhA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLA87Q5WdNy0wE4vqg_hcqSvA1Ku7g",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/mqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLBDcFcnFn-1fLn3B_FwEc6zLKlIDw",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBCuOt3eErhqNsp4QFVHIww6_uq9g",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/hqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLA0j6t_ZFaggFMOYxf2DmRjQORr5g",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLCSAzyjnuKp8i7X_2Ce1epGjccidw",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/sddefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCuytJOUjsL2iWi1mIw01ZIBtNI6Q",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLCrv9QQQvlhX9Ni03A3PTs7BhATKQ",
+        "url": "https://i9.ytimg.com/vi/ZVvuUlbOcQo/maxresdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLD_wIt8tFDQ_Vr1PTCB82K1440n8g",
         "width": 1280,
         "height": 720
       }
@@ -35718,7 +35701,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "K_0VkMPpQ1m8v_mbeUV1QBIlBng",
+  "etag": "K60Tx6C6LecII4X-Il96jlQ0l6E",
   "id": "dLfpmPBzK4I",
   "snippet": {
     "publishedAt": "2026-12-22T13:55:53Z",
@@ -35787,7 +35770,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "51",
+    "viewCount": "60",
     "likeCount": "2",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -37747,7 +37730,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "h1cfxh3w1_Xm690fAQOIgMgzvmA",
+  "etag": "0ju9BSgXH7ZVUt7Fsidni2a4AMI",
   "id": "g3N5-Aq8WXg",
   "snippet": {
     "publishedAt": "2026-07-27T04:52:24Z",
@@ -37756,27 +37739,27 @@
     "description": "July 26, 2026: 10th Sunday of Pentecost.\nToday's Divine Liturgy can be found at http://ololc.org/sunday.pdf.\n\nPage 425 -- Sunday A (Glorious Pentecost)\nPage 748 -- Creed\nPage 774 -- Anaphora of Saint Peter, Head of the Apostles",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CPCgqtkG&rs=AOn4CLD0soJJg-Ie7rW7m1LV7uBBVLSdRw",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/default.jpg?sqp=CKCCr9kG&rs=AOn4CLCvK7D4lYz7yfvbjZepgwlwnQRFBQ",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBNgUL0bGLtIPSxyS0r1f1iWNbblA",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/mqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCe0lbiaS-0fLv_lxooclEV6WU4zg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBp052K_eSfG3KNu2cdjdRRBAlPWA",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/hqdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCuOjLph6E33ew0AeD2MO2Hr7di8w",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLA92AC2yeNs2h1-bgZy9qAx0004NQ",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/sddefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCeBi--AO_eKXQYypMzgLhdJfkfxA",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLAsIs4BaykLcX3bzrm37410Ae4BZQ",
+        "url": "https://i9.ytimg.com/vi/g3N5-Aq8WXg/maxresdefault.jpg?sqp=CKCCr9kG&rs=AOn4CLCSp34-9-K4g4UCjBUl4IFjsyogug",
         "width": 1280,
         "height": 720
       }
@@ -42910,7 +42893,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "AkFp0BRyIUEpLjzkYdRsGImiKyQ",
+  "etag": "Ea0RjvKtfd-mMzIIiA-J4sUjgBQ",
   "id": "jnBAmFso5iw",
   "snippet": {
     "publishedAt": "2026-12-19T13:52:00Z",
@@ -42978,7 +42961,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "62",
+    "viewCount": "64",
     "likeCount": "3",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -43030,7 +43013,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "d8ppHUfZ38tu6BUXRbW7wplMJWc",
+  "etag": "DREWimbMt_DGAIpLDUNSptg1q6c",
   "id": "jy9f_-9aSgc",
   "snippet": {
     "publishedAt": "2026-07-26T17:03:24Z",
@@ -43039,27 +43022,27 @@
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CPCgqtkG&rs=AOn4CLCESdG3EBIykwAxn_5nisXvwH4Umg",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/default.jpg?sqp=CMyEr9kG&rs=AOn4CLD-h8mZBmwevkkcIS-FrOQa-OD4XA",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLC09WGvfcP0Vtb8VUvFBxFuXKG_0A",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/mqdefault.jpg?sqp=CMyEr9kG&rs=AOn4CLCf1xe6ZXAlR0e2okNK_t4Nx26CNQ",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLDrJXbT-TRoIYGlpcrpljV_NtxgqQ",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/hqdefault.jpg?sqp=CMyEr9kG&rs=AOn4CLCL99Fw8pNtLZsuihk3h2bsl3_Crw",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CPCgqtkG&rs=AOn4CLA-SJMlvxeF5LC3cYY98UzqQnEoiA",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/sddefault.jpg?sqp=CMyEr9kG&rs=AOn4CLCnx1kft3OQqNDYBeAVv3S6ObZaVw",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CPCgqtkG&rs=AOn4CLBNJATgkxvDf5_ZbMU_QxydeADl1Q",
+        "url": "https://i9.ytimg.com/vi/jy9f_-9aSgc/maxresdefault.jpg?sqp=CMyEr9kG&rs=AOn4CLBFJ5HuFBCOAGw4LpywMR-Boh76RA",
         "width": 1280,
         "height": 720
       }
@@ -46288,7 +46271,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "TgjQnqvJwyv1aESBDHOJN955f94",
+  "etag": "nQdxzFBLWS5ZV6ChCBz_tBFSWyQ",
   "id": "miLoBXuouPI",
   "snippet": {
     "publishedAt": "2026-12-20T13:43:51Z",
@@ -46334,7 +46317,8 @@
     "localized": {
       "title": "The Christmas Novena",
       "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Mia.\nReflection by Abouna Dominique.\n\nFourth prayer -- Dec. 19: (modern)\nO Mighty One, seated in the heavenly heights,\nyou left the glory  of  your divinity and loved the lowliness \nof our human nature to become our model of humility and \nlowliness.  We  implore  you,  through  your  pure  nativity \nand  through  the  intercession  of  your  Mother  and  Saint \nJoseph, your chosen one, to give us humility of heart and \nthe  denial  of  ourselves,  that  we  may  remove  all  pride \nwhich  prevents  us  from  knowing  you.  We  would  then \nrealize the weakness of our condition and glorify you, for \nyou  alone  are  holy  and  great  is  your  name.  To  you  be \nglory, power, and strength. Amen.\n\nFourth prayer -- Dec. 19: (classic)\n\nO Most High, by nature supreme and outranking all men and all things,\nWho has left the magnificence of Your Divinity\nand loved the lowliness of our humanity to become for us a\nmodel in humility and lowliness;\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us humility of heart and an accurate estimation of ourselves.\nHelp us to conquer every show of false pride, which would have us choose\nour own whims rather than Your Will.\nMay we realize that, compared to You, we are little indeed.\nGlory be to You, for You alone are holy and great is Your Name.\nTo You be Glory, Magnificence and Power!\n\nAmen\n\nReflection by Abouna Dominique.\n\nChapters:\n00:00:00 Recording starts\n00:09:53 Glory to the Voice\n00:15:28 Oration\n00:18:33 Reflection by Abouna Dominique\n00:35:30 Arsal Allah\n00:44:11 Benediction"
-    }
+    },
+    "defaultAudioLanguage": "en"
   },
   "contentDetails": {
     "duration": "PT53M50S",
@@ -46356,7 +46340,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "63",
+    "viewCount": "65",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -52224,7 +52208,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "rxaOSAd-8EHpvLsHDCucZgdSF58",
+  "etag": "mYsNOeoN7tMh7cbB5Q2_3CsRpqU",
   "id": "t98RJnvPLis",
   "snippet": {
     "publishedAt": "2020-08-26T00:49:12Z",
@@ -52287,7 +52271,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "1217",
+    "viewCount": "1218",
     "likeCount": "24",
     "dislikeCount": "7",
     "favoriteCount": "0",
@@ -56120,7 +56104,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "4MDkSULW3FDolvQbYlUZL9vr9lI",
+  "etag": "oFcWpyqhwj0aFhO3JA8Y08Wh_q0",
   "id": "xmyMG6JWR6A",
   "snippet": {
     "publishedAt": "2026-12-16T14:59:52Z",
@@ -56188,7 +56172,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "127",
+    "viewCount": "128",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -56693,7 +56677,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "ADg89DOlHngISt_mMyi6TDy-jj4",
+  "etag": "ly-KfpO8RKHpxRF8FyNdauAm_cw",
   "id": "yRpPUytzVwA",
   "snippet": {
     "publishedAt": "2026-12-18T14:02:00Z",
@@ -56761,7 +56745,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "60",
+    "viewCount": "61",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -58078,7 +58062,7 @@
 }
 {
   "kind": "youtube#video",
-  "etag": "cEuUbdjwjkNXeu5yjlOTSPaWqac",
+  "etag": "KieJ_RTou5YOb3bSoJkr2LVA0Ic",
   "id": "zPHnBHpJLzU",
   "snippet": {
     "publishedAt": "2026-12-17T17:15:11Z",
@@ -58146,7 +58130,7 @@
     "selfDeclaredMadeForKids": false
   },
   "statistics": {
-    "viewCount": "123",
+    "viewCount": "125",
     "likeCount": "4",
     "dislikeCount": "0",
     "favoriteCount": "0",
