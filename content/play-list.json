@@ -1,9 +1,9 @@
 {
   "kind": "youtube#playlist",
-  "etag": "CAzqPxVba4PhJm1D79lwzAAhXEs",
+  "etag": "pRnkiZvXDj9lJS2ALaMpvdFCHm4",
   "id": "PLY_2xpZKcmrs",
   "snippet": {
-    "publishedAt": "2026-12-14T17:35:22.671587118Z",
+    "publishedAt": "2026-12-14T17:35:22.671587Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Christmas Novena with reflections 2025",
     "description": "",
@@ -52,43 +52,38 @@
 }
 {
   "kind": "youtube#playlist",
-  "etag": "CZfoySWko3uYRAPB8DKvdyEquVo",
+  "etag": "ktrZXSJ8_tF2UTEmTStOslOVYSQ",
   "id": "PLbRKcJACCSws",
   "snippet": {
-    "publishedAt": "2026-12-14T16:57:48.907957071Z",
+    "publishedAt": "2026-12-14T16:57:48.907957Z",
     "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
     "title": "Christmas Novena with reflections 2026",
     "description": "",
     "thumbnails": {
       "default": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/default.jpg",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/default.jpg",
         "width": 120,
         "height": 90
       },
       "medium": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/mqdefault.jpg",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/mqdefault.jpg",
         "width": 320,
         "height": 180
       },
       "high": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/hqdefault.jpg",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/hqdefault.jpg",
         "width": 480,
         "height": 360
       },
       "standard": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/sddefault.jpg",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/sddefault.jpg",
         "width": 640,
         "height": 480
       },
       "maxres": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/maxresdefault.jpg",
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/maxresdefault.jpg",
         "width": 1280,
         "height": 720
-      },
-      "uhd": {
-        "url": "https://i.ytimg.com/vi/dLfpmPBzK4I/uhddefault.jpg",
-        "width": 3840,
-        "height": 2160
       }
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
@@ -982,7 +977,114 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "bUVE13b1tdpmf-5S8E7t9tYvkTQ",
+  "etag": "joavEp7hM3SX5RIHfZ4pExx4nhI",
+  "id": "UExiUktjSkFDQ1N3cy5DQUNERDQ2NkIzRUQxNTY1",
+  "snippet": {
+    "publishedAt": "2026-12-22T13:51:56Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by George.\nReflection by Bishop Gregory.\n\nNinth prayer -- Dec. 23: (modern)\n\nO  Lord,  though  you  are  rich  by  nature,  you  loved  the \npoverty  of  our  humanity  when  you  became  man  like  us. \nThough you were the descendant of kings and the heir of \nDavid, the venerable, you were satisfied with a grotto and \na  humble  manger.    We  implore  you,  through  your  pure \nnativity and through the intercession of your mother and \nSaint  Joseph,  your  chosen  one,  to  give  us  a  love  of \nvoluntary  poverty,  that  we  may  be  satisfied  only  with \nwhat  is  necessary  for  our  existence,  avoiding  waste  and \nthe love of an easy life, all the days of our lives. Amen.\n\n\n\nNinth Oration -- Dec. 23: (classic)\n\n0 God, Who in Your very nature contain all the riches of heaven and earth,\nYou loved the poverty of humanity by choosing to become one of us,\nYou are the descendant of Kings and the Heir of David the Venerable.\nYou were satisfied to be born a stable and a humble manger.\n \nWe beseech You, through Your Pure Nativity \nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us an appreciation of voluntary poverty.\nMay we be satisfied with only that which is necessary for the maintenance of our lives.\nTeach us to flee from excessive luxury and the love of abundance all the days of our lives.\n\nAmen\n\nChapters:\n00:00:00 Recording starts\n00:07:26 Glory to the Voice\n00:13:03 Oration\n00:21:58 Reflection by Bishop Gregory\n00:33:40 Arsal Allah\n00:42:57 Benediction",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "playlistId": "PLbRKcJACCSws",
+    "position": 0,
+    "resourceId": {
+      "kind": "youtube#video",
+      "videoId": "tdAKQC8KGkE"
+    },
+    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
+  },
+  "contentDetails": {
+    "videoId": "tdAKQC8KGkE",
+    "videoPublishedAt": "2026-12-24T14:26:27Z"
+  }
+}
+{
+  "kind": "youtube#playlistItem",
+  "etag": "CTteN-bH0R4_giyQeuiiZjMJZq0",
+  "id": "UExiUktjSkFDQ1N3cy41MzJCQjBCNDIyRkJDN0VD",
+  "snippet": {
+    "publishedAt": "2026-12-22T13:51:17Z",
+    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
+    "title": "The Christmas Novena",
+    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:03:21 Glory to the Voice\n00:09:09 Oration\n00:11:45 Reflection by Abouna Nadim\n00:30:53 Arsal Allah\n00:40:04 Benediction",
+    "thumbnails": {
+      "default": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/default.jpg",
+        "width": 120,
+        "height": 90
+      },
+      "medium": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/mqdefault.jpg",
+        "width": 320,
+        "height": 180
+      },
+      "high": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/hqdefault.jpg",
+        "width": 480,
+        "height": 360
+      },
+      "standard": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/sddefault.jpg",
+        "width": 640,
+        "height": 480
+      },
+      "maxres": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "uhd": {
+        "url": "https://i.ytimg.com/vi/DowflQn5Kts/uhddefault.jpg",
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "playlistId": "PLbRKcJACCSws",
+    "position": 1,
+    "resourceId": {
+      "kind": "youtube#video",
+      "videoId": "DowflQn5Kts"
+    },
+    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
+    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
+  },
+  "contentDetails": {
+    "videoId": "DowflQn5Kts",
+    "videoPublishedAt": "2026-12-23T14:10:57Z"
+  }
+}
+{
+  "kind": "youtube#playlistItem",
+  "etag": "58akfN2nWHQKcBXmh6t0q_rrM2c",
   "id": "UExiUktjSkFDQ1N3cy4yODlGNEE0NkRGMEEzMEQy",
   "snippet": {
     "publishedAt": "2026-12-14T17:17:44Z",
@@ -1023,7 +1125,7 @@
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "playlistId": "PLbRKcJACCSws",
-    "position": 0,
+    "position": 2,
     "resourceId": {
       "kind": "youtube#video",
       "videoId": "dLfpmPBzK4I"
@@ -1038,58 +1140,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "FaykJ_N9UeNKHyPQssXbR9nfDdY",
-  "id": "UExiUktjSkFDQ1N3cy5DQUNERDQ2NkIzRUQxNTY1",
-  "snippet": {
-    "publishedAt": "2026-12-22T13:51:56Z",
-    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
-    "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by George.\nReflection by Bishop Gregory.\n\nNinth prayer -- Dec. 23: (modern)\n\nO  Lord,  though  you  are  rich  by  nature,  you  loved  the \npoverty  of  our  humanity  when  you  became  man  like  us. \nThough you were the descendant of kings and the heir of \nDavid, the venerable, you were satisfied with a grotto and \na  humble  manger.    We  implore  you,  through  your  pure \nnativity and through the intercession of your mother and \nSaint  Joseph,  your  chosen  one,  to  give  us  a  love  of \nvoluntary  poverty,  that  we  may  be  satisfied  only  with \nwhat  is  necessary  for  our  existence,  avoiding  waste  and \nthe love of an easy life, all the days of our lives. Amen.\n\n\n\nNinth Oration -- Dec. 23: (classic)\n\n0 God, Who in Your very nature contain all the riches of heaven and earth,\nYou loved the poverty of humanity by choosing to become one of us,\nYou are the descendant of Kings and the Heir of David the Venerable.\nYou were satisfied to be born a stable and a humble manger.\n \nWe beseech You, through Your Pure Nativity \nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us an appreciation of voluntary poverty.\nMay we be satisfied with only that which is necessary for the maintenance of our lives.\nTeach us to flee from excessive luxury and the love of abundance all the days of our lives.\n\nAmen\n\nReflection by Bishop Gregory.",
-    "thumbnails": {
-      "default": {
-        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/default.jpg?v=6b2a7f96",
-        "width": 120,
-        "height": 90
-      },
-      "medium": {
-        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/mqdefault.jpg?v=6b2a7f96",
-        "width": 320,
-        "height": 180
-      },
-      "high": {
-        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/hqdefault.jpg?v=6b2a7f96",
-        "width": 480,
-        "height": 360
-      },
-      "standard": {
-        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/sddefault.jpg?v=6b2a7f96",
-        "width": 640,
-        "height": 480
-      },
-      "maxres": {
-        "url": "https://i.ytimg.com/vi/tdAKQC8KGkE/maxresdefault.jpg?v=6b2a7f96",
-        "width": 1280,
-        "height": 720
-      }
-    },
-    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
-    "playlistId": "PLbRKcJACCSws",
-    "position": 1,
-    "resourceId": {
-      "kind": "youtube#video",
-      "videoId": "tdAKQC8KGkE"
-    },
-    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
-    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
-  },
-  "contentDetails": {
-    "videoId": "tdAKQC8KGkE",
-    "videoPublishedAt": "2026-12-22T13:48:06Z"
-  }
-}
-{
-  "kind": "youtube#playlistItem",
-  "etag": "PHKy1BjpbaoUXA78CFmQ_z442zg",
+  "etag": "1G0GkpcFwweKzAWF_G3xuHU7jYQ",
   "id": "UExiUktjSkFDQ1N3cy41NkI0NEY2RDEwNTU3Q0M2",
   "snippet": {
     "publishedAt": "2026-12-14T16:58:31Z",
@@ -1130,7 +1181,7 @@
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "playlistId": "PLbRKcJACCSws",
-    "position": 2,
+    "position": 3,
     "resourceId": {
       "kind": "youtube#video",
       "videoId": "miLoBXuouPI"
@@ -1145,7 +1196,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "3SFvTidO-hmk22PDVQwPlVD069I",
+  "etag": "hkcVXTitEHHtsw7iJxWHeUVBqjo",
   "id": "UExiUktjSkFDQ1N3cy4xMkVGQjNCMUM1N0RFNEUx",
   "snippet": {
     "publishedAt": "2026-12-14T17:33:41Z",
@@ -1186,7 +1237,7 @@
     },
     "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
     "playlistId": "PLbRKcJACCSws",
-    "position": 3,
+    "position": 4,
     "resourceId": {
       "kind": "youtube#video",
       "videoId": "jnBAmFso5iw"
@@ -1197,62 +1248,6 @@
   "contentDetails": {
     "videoId": "jnBAmFso5iw",
     "videoPublishedAt": "2026-12-19T13:52:00Z"
-  }
-}
-{
-  "kind": "youtube#playlistItem",
-  "etag": "9CTGtS4sq6Wu77waeEMtpDc379s",
-  "id": "UExiUktjSkFDQ1N3cy41MzJCQjBCNDIyRkJDN0VD",
-  "snippet": {
-    "publishedAt": "2026-12-22T13:51:17Z",
-    "channelId": "UCHYXf9VZK51bNOz-zJX9T6Q",
-    "title": "The Christmas Novena",
-    "description": "The Christmas Novena prayers can be found at http://ololc.org/doc/novena.pdf.\nCover art by Josef.\nReflection by Abouna Nadim.\n\nEighth prayer – Dec. 22: (modern)\n\nO King of Great Counsel, you have united the magnificence \nof  your  resplendent  power  with  the  prudence  of  human \njudgment when you, the almighty and powerful God, took \nflight to Egypt to escape Herod. We implore you, through \nyour  pure  nativity  and  through  the  intercession  of  your \nmother  and  Saint  Joseph,  your  chosen  one,  to  grant  us \nsound judgment in all of our actions, that we may act in all \nwisdom and serve you all the days of our lives. Amen.  \n\nEighth oration – Dec. 22: (classic)\n\nO King of Great Counsel,\nYou joined Your admirable power with the prudence of human judgment\nwhen You, the Mighty and AII-Powerful God, fled into Egypt from the face of Herod.\n\nWe beseech You, through Your Pure Nativity\nand through the intercession of Your Mother and Saint Joseph, Your Chosen One,\nto grant us good judgment in all our actions,\nthat we may think and act wisely all the days of our lives\nas we subject ourselves to Your divine service.\n\nAmen\n\n\nChapters:\n00:00:00 Recording starts\n00:03:21 Glory to the Voice\n00:09:09 Oration\n00:11:45 Reflection by Abouna Nadim\n00:30:53 Arsal Allah\n00:40:04 Benediction",
-    "thumbnails": {
-      "default": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/default.jpg?v=6b268aaa",
-        "width": 120,
-        "height": 90
-      },
-      "medium": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/mqdefault.jpg?v=6b268aaa",
-        "width": 320,
-        "height": 180
-      },
-      "high": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/hqdefault.jpg?v=6b268aaa",
-        "width": 480,
-        "height": 360
-      },
-      "standard": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/sddefault.jpg?v=6b268aaa",
-        "width": 640,
-        "height": 480
-      },
-      "maxres": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/maxresdefault.jpg?v=6b268aaa",
-        "width": 1280,
-        "height": 720
-      },
-      "uhd": {
-        "url": "https://i.ytimg.com/vi/DowflQn5Kts/uhddefault.jpg?v=6b268aaa",
-        "width": 3840,
-        "height": 2160
-      }
-    },
-    "channelTitle": "Our Lady of Lebanon Brooklyn, NY",
-    "playlistId": "PLbRKcJACCSws",
-    "position": 4,
-    "resourceId": {
-      "kind": "youtube#video",
-      "videoId": "DowflQn5Kts"
-    },
-    "videoOwnerChannelTitle": "Our Lady of Lebanon Brooklyn, NY",
-    "videoOwnerChannelId": "UCHYXf9VZK51bNOz-zJX9T6Q"
-  },
-  "contentDetails": {
-    "videoId": "DowflQn5Kts",
-    "videoPublishedAt": "2026-12-19T13:46:16Z"
   }
 }
 {
@@ -3006,7 +3001,7 @@
 }
 {
   "kind": "youtube#playlistItem",
-  "etag": "ysueTCpB8XP83V7384AhXIHxtd4",
+  "etag": "M8EUUwW-CE6J739o8wCB3F8ncAQ",
   "id": "UEx2Tkg4eVRPMUFIYzdlbzVPeFJQUkxjT29VTVpHZGVzNC4xMkVGQjNCMUM1N0RFNEUx",
   "snippet": {
     "publishedAt": "2026-03-31T14:22:16Z",
